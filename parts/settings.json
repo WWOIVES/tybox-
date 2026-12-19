@@ -1,0 +1,10 @@
+{
+  "wallpaper": "https://www.loliapi.com/acg/",
+  "logo": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/3CEAE9E_773_wexfnw_20250911190012684newMediaFile.gif",
+  "spider_url": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg",
+  "spider_md5": "27a4dc1c26a0a839ba248264a8e9245e",
+  "spider_file": "",
+  "name_prefix": "",
+  "notes": "修改本文件即可更换壁纸、Logo、spider 包和站点名称前缀",
+  "auto_update_parts": false
+}

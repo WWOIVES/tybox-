@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>我的 TVBox 配置</title>
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+  <style>
+    body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1020;color:#eef3ff;font-family:system-ui,"Microsoft YaHei",sans-serif}
+    main{width:min(680px,calc(100% - 32px));padding:36px;border:1px solid #26355c;border-radius:20px;background:#121a30;box-shadow:0 20px 60px #0006}
+    h1{margin:0 0 12px;font-size:26px}
+    p{color:#9fb0d4;line-height:1.7}
+    code,a{color:#79b8ff}
+    a{word-break:break-all}
+    .box{margin-top:20px;padding:16px;border-radius:12px;background:#0d1428;border:1px solid #223057}
+  </style>
+</head>
+<body>
+<main>
+  <h1>我的 TVBox 配置</h1>
+  <p>这是由我持续维护的 TVBox 配置地址。复制下面的地址，填入 TVBox / 影视仓的「配置地址」即可使用。</p>
+  <div class="box">
+    <strong>配置地址：</strong><br>
+    <a id="cfg" href="./config.json">./config.json</a>
+  </div>
+  <p style="margin-top:20px">配置内容包含站点、解析、直播、规则等模块。每次更新后本页文件会自动替换，地址保持不变。</p>
+</main>
+<script>
+  document.getElementById('cfg').textContent = location.href.replace(/index\.html?$/, '') + 'config.json';
+  document.getElementById('cfg').href = 'config.json';
+</script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+﻿enabled,key,name,type,api,searchable,quickSearch,filterable,changeable,indexs,timeout,类型,ext,style,notes,lock_name
+1,Douban,🐮【免费分享】🐮,3,csp_NewDouBanGuard,0,0,0,,1,,,https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt,,,0
+1,Doubanaaaa,🐮【更新日期:20261219】🐮,3,csp_NewDouBanGuard,0,0,0,,1,,,https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt,,,0
+1,Wexconfig,🐮配置┃中心🐮,3,csp_PanConfigGuard,0,,,0,0,,,,"{""type"":""list""}",,0
+1,MyPan,🐮我的┃网盘🐮,3,csp_MyPanGuard,0,,,0,0,,,,"{""type"":""list""}",,0
+1,花卷,💓花卷┃4K💓‍,3,csp_AiNewHuaJuanGuard,1,1,,0,,,,,,,0
+1,玩偶,💓‍玩偶┃4K💓‍,3,csp_AiNewWoggGuard,1,1,,0,,,,,,,0
+1,AiNewGuanYing,💓‍观影┃4K💓‍,3,csp_AiNewGuanYingGuard,1,1,,0,,,,,,,0
+1,AiQwMkv,💓‍七味┃4K💓‍,3,csp_AiQwMkvGuard,1,1,,0,,,,,,,0
+1,AiNewPianKu,💓盘库┃4K💓,3,csp_AiNewPianKuGuard,1,1,,0,,,,,,,0
+1,AiNewHuBan,💓虎斑┃4K💓,3,csp_AiNewHuBanGuard,1,1,,0,,,,,,,0
+1,AiNewMuOu,💓木偶┃4K💓,3,csp_AiNewMuOuGuard,1,1,,0,,,,,,,0
+1,AiNewDuoDuo,💓多多┃4K💓,3,csp_AiNewDuoDuoGuard,1,1,,0,,,,,,,0
+1,AiNewKuaiYing,💓快影┃4K💓,3,csp_AiNewKuaiYingGuard,1,1,,0,,,,,,,0
+1,AiNewLaBi,💓蜡笔┃4K💓,3,csp_AiNewLaBiGuard,1,1,,0,,,,,,,0
+1,AiNewJuTou,💓剧透┃4K💓,3,csp_AiNewJuTouGuard,1,1,,0,,,,,,,0
+1,AiNewLibvio,💓立播┃4K💓,3,csp_AiNewLibvioGuard,1,1,,0,,,,,,,0
+1,原盘,💓‍原盘┃4K💓‍,3,csp_AiNewZhiNan4KGuard,1,1,,0,,,,,,,0
+1,蜗牛,💓‍蜗牛┃4K💓‍,3,csp_AiNewWoNiu4KGuard,1,1,,0,,,,,,,0
+1,AiPan1Me,💓盘迷┃4K💓,3,csp_AiPan1MeGuard,1,1,,0,,,,,,,0
+1,AiNewYiDong4K,💓逸动┃4K💓,3,csp_AiNewYiDong4KGuard,1,1,,0,,,,,,,0
+1,WexHanXiaoQuan,💥韩剧┃秒播💥,3,csp_WexAiHanXiaoQuanGuard,1,1,,0,,,,,,,0
+1,WexAiGuaZi,💥瓜子┃秒播💥,3,csp_WexAiGuaZiGuard,1,1,,0,,,,,,,0
+1,WexAiGuLu,💥咕噜┃秒播💥,3,csp_WexAiGuLuGuard,1,1,,0,,,,,,,0
+1,WexAiDuBoKu,💥独播┃秒播💥,3,csp_WexAiDuBoKuGuard,1,1,,0,,,,,,,0
+1,WexAiYueYue,💥闪电┃秒播💥,3,csp_WexAiYueYueGuard,1,1,,0,,,,,,,0
+1,WexAiWenCai,💥文才┃秒播💥,3,csp_WexAiWenCaiGuard,1,1,,0,,,,,,,0
+1,WexFengYe4K,💥小枫┃秒播💥,3,csp_WexFengYe4KGuard,1,1,,0,,,,,,,0
+1,賤賤,💥贱片┃秒播💥,3,csp_WexAiJianPianGuard,1,1,,0,,,,,,,0
+1,WexAiPingGuo,💥苹果┃秒播💥,3,csp_WexAiPingGuoGuard,1,1,,0,,,,,,,0
+1,WexAiJuZhi,💥橘汁┃秒播💥,3,csp_WexAiJuZhiGuard,1,1,,0,,,,,,,0
+1,下饭,💥下饭┃秒播💥,3,csp_WexAiJuXiaFanGuard,1,1,,0,,,,,,,0
+1,AppV7 | 大师兄,💥师兄┃秒播💥,3,csp_WexAppV7Guard,1,,,0,,120,,"{""config"":""AppV7Dsx"",""proxyImg"":false}",,,0
+1,AppV7 | 粉猪追剧,💥粉猪┃秒播💥,3,csp_WexAppV7Guard,1,,,0,,120,,"{""config"":""AppV7Fz"",""proxyImg"":false}",,,0
+1,AppV7 | 追剧达人,💥追剧┃秒播💥,3,csp_WexAppV7Guard,1,,,0,,120,,"{""config"":""AppV7Zjdr"",""proxyImg"":false}",,,0
+1,AppV7 | 小柚子,💥柚子┃秒播💥,3,csp_WexAppV7Guard,1,,,0,,120,,"{""config"":""AppV7Xyz"",""proxyImg"":false}",,,0
+1,AppV7 | 蒙太奇,💥太奇┃秒播💥,3,csp_WexAppV7Guard,1,,,0,,120,,"{""config"":""AppV7Mtq"",""proxyImg"":false}",,,0
+1,AppV7 | 小黄人,💥黄人┃秒播💥,3,csp_WexAppV7Guard,1,,,0,,120,,"{""config"":""AppV7Xhr"",""proxyImg"":false}",,,0
+1,WexAiYiYs,💥伊影┃秒播💥,3,csp_WexAiYiYsGuard,1,1,,0,,,,,,,0
+1,WexAiReBo,💥热播┃秒播💥,3,csp_WexAiReBoGuard,1,1,,0,,,,,,,0
+1,WexAiBoBo,🎇伯伯┃秒播🎇,3,csp_WexAiBoBoGuard,1,1,,0,,,,,,,0
+1,WexAiIkanBot,🎇爱看┃采集🎇,3,csp_WexAiIkanBotGuard,1,1,,0,,,,,,,0
+1,LiveAiHuYa,🐯‍虎牙┃直播🐯‍,3,csp_LiveAiHuYaGuard,1,,,0,,,,,,,0
+1,LiveAiDouYu,🐳斗鱼┃直播🐳,3,csp_LiveAiDouYuGuard,1,,,0,,,,,,,0
+1,ManJuAiHongGuo,🍉漫短┃小红🍉,3,csp_ManJuAiHongGuoGuard,1,,,0,,,短剧,,,,0
+1,ManJuAiHuoLong,🍉漫剧┃小龙🍉,3,csp_ManJuAiHuoLongGuard,1,,,0,,,短剧,,,,0
+1,ManJuAiQiMao,🍉漫剧┃小猫🍉,3,csp_ManJuAiQiMaoGuard,1,,,0,,,短剧,,,,0
+1,ManJuAiXiFan,🍉漫短┃小喜🍉,3,csp_ManJuAiXiFanGuard,1,,,0,,,短剧,,,,0
+1,ManJuAiHeMa,🍉漫短┃小马🍉,3,csp_ManJuAiHeMaGuard,1,,,0,,,短剧,,,,0
+1,DuanJuAiHaoKan,🍉短剧┃好看🍉,3,csp_DuanJuAiHaoKanGuard,1,,,0,,,短剧,,,,0
+1,DuanJuAiQiMiao,🍉短剧┃小猫🍉,3,csp_DuanJuAiQiMiaoGuard,1,,,0,,,短剧,,,,0
+1,DuanJuAiXingYa,🍉短剧┃星星🍉,3,csp_DuanJuAiXingYaGuard,1,,,0,,,短剧,,,,0
+1,DuanJuAiWeiGuan,🍉短剧┃小薇🍉,3,csp_DuanJuAiWeiGuanGuard,1,,,0,,,短剧,,,,0
+1,AnimeAiGongHeGuo,🤡共和┃动漫🤡,3,csp_AnimeAiGongHeGuoGuard,1,,,0,,,,,,,0
+1,AnimeXiFan,🤡稀饭┃动漫🤡,3,csp_AnimeXiFanGuard,1,,,0,,,,,,,0
+1,AnimeCiYuanCheng,🤡次元┃动漫🤡,3,csp_AnimeCiYuanChengGuard,1,,,0,,,,,,,0
+1,AnimeAiMoDu,🤡魔都┃动漫🤡,3,csp_AnimeAiMoDuGuard,1,,,0,,,,,,,0
+1,BookHongGuo,🎃‍小红┃听书🎃,3,csp_BookHongGuoGuard,1,,,0,,,,,,,0
+1,BookHeMa,🎃‍小马┃听书🎃,3,csp_BookHeMaGuard,1,,,0,,,,,,,0
+1,BookAiYueTing,🎃‍悦庭┃听书🎃,3,csp_BookAiYueTingGuard,1,,,0,,120,,,,,0
+1,BookAi23TingShu,🎃‍爱上┃听书🎃,3,csp_BookAi23TingShuGuard,1,,,0,,,,,,,0
+1,ChildrenAiBaoBao,👼宝宝┃儿歌👼,3,csp_ChildrenAiBaoBaoGuard,1,,,0,,,,,"{""type"":""rect"",""ratio"":2}",,0
+1,ChildrenAiBeiWa,👼贝贝┃儿歌👼,3,csp_ChildrenAiBeiWaGuard,1,,,0,,,,,"{""type"":""rect"",""ratio"":2}",,0
+1,ChildrenAiTuTu,👼兔兔┃儿歌👼,3,csp_ChildrenAiTuTuGuard,1,,,0,,,,,"{""type"":""rect"",""ratio"":2}",,0
+1,MusicAiTangDou,💃跳舞┃教学💃,3,csp_MusicAiTangDouGuard,1,,,0,,,,,"{""type"":""rect"",""ratio"":2}",,0
+1,MusicAiLiYuan,🎎戏曲┃秒播🎎,3,csp_MusicAiLiYuanGuard,1,,,0,,,,,"{""type"":""rect"",""ratio"":2}",,0
+1,MusicAiQingTing,🎼蜻蜓┃电台🎼,3,csp_MusicAiQingTingGuard,1,,,0,,,,,,,0
+1,MusicAiIKtv,🎼KTV┃音乐🎼,3,csp_MusicAiIKtvGuard,1,,,0,,,,,,,0
+1,MusicAiKuWoa,🎼小酷┃音乐🎼,3,csp_MusicAiKuWoaGuard,1,,,0,,,,,,,0
+1,MusicAi163,🎼易听┃音乐🎼,3,csp_MusicAi163Guard,1,,,0,,,,,,,0
+1,MusicAiKuWo,🎼酷听┃音乐🎼,3,csp_MusicAiKuWoGuard,1,,,0,,,,,,,0
+1,MusicAiLunHui,🎼轮回┃舞曲🎼,3,csp_MusicAiLunHuiGuard,1,,,0,,,,,,,0
+1,SportAiFeiQiu,🌐飞球┃体育🌐,3,csp_SportAiFeiQiuGuard,1,,,0,,,,,"{""type"":""list""}",,0
+1,SportAiGuaZi,🌐瓜子┃体育🌐,3,csp_SportAiGuaZiGuard,1,,,0,,,,,"{""type"":""list""}",,0
+1,SportAiKanQiuTong,🌐球通┃体育🌐,3,csp_SportAiKanQiuTongGuard,1,,,0,,,,,"{""type"":""list""}",,0
+1,SportAiKanqiu,🌐八八┃体育🌐,3,csp_SportAiKanqiuGuard,1,,,0,,,,,,,0
+1,SportAiKaFei,🌐咖啡┃体育🌐,3,csp_SportAiKaFeiGuard,1,,,0,,,,,"{""type"":""list""}",,0
+1,SportAiWwe,🌐WWE┃体育🌐,3,csp_SportAiWweGuard,1,,,0,,,,,"{""type"":""list""}",,0
+1,FakeAi115Share,💓115┃分享💓‍,3,csp_FakeAi115ShareGuard,1,,,0,,50,,,"{""type"":""list""}",,0
+1,Emby,💓Emby┃4K💓,3,csp_EmbyGuard,1,1,,0,,,,,,,0
+1,Emby001,💓Emby001┃4K💓,3,csp_EmbyDiyGuard,1,1,,0,,,,"{""embynumber"":0}",,,0
+1,AList,👁️Alist┃DIY👁️,3,csp_AListGuard,1,,,0,,,,,,,0
+1,webdav,👁️WebDav┃DIY👁️,3,csp_WebDAVGuard,1,,,0,,,,,,,0
+1,DiyVod,👁Vod┃DIY👁️,3,csp_DiyVodGuard,1,,,0,,,,,"{""type"":""list""}",,0
+1,biliys,🅱哔哩┃影视🅱,3,csp_BiliYsGuard,1,1,1,,,,,,,,0
+1,bilibili, 🅱‍哔哩┃合集🅱‍,3,csp_BiliGuard,1,1,1,0,,,,"{""json"":""https://support-chat.rongcloud.cn/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBYkE9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--47a8ff0e68559a89a9a75b37d09a2b0854dc5a8a/bili001.txt""}","{""type"":""rect"",""ratio"":1.433}",,0
+1,bilixiqu, 🅱‍哔哩┃戏曲🅱‍,3,csp_BiliGuard,1,1,1,0,,,,"{""json"":""https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/183E562_773_xiqu_20251130182006749newMediaImage.txt""}","{""type"":""rect"",""ratio"":1.433}",,0
+1,biliych, 🅱‍哔哩┃歌曲🅱‍,3,csp_BiliGuard,1,1,1,0,,,,"{""json"":""https://support-chat.rongcloud.cn/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBYkU9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3083f43a14e6b59f4bfe248478a3a8765b34bfdd/bilisong.txt""}","{""type"":""rect"",""ratio"":1.433}",,0
+1,少儿教育,📚少儿┃教育📚,3,csp_BiliGuard,0,0,,0,,,,"{""json"":""https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/3C3AB7A_773_ertong_20250828171550247newMediaImage.txt""}","{""type"":""rect"",""ratio"":1.597}",,0
+1,小学课堂,📚小学┃课堂📚,3,csp_BiliGuard,0,0,,0,,,,"{""json"":""https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/4A3AA71_773_xiaoxue_20250828171535645newMediaImage.txt""}","{""type"":""rect"",""ratio"":1.597}",,0
+1,初中课堂,📚初中┃课堂📚,3,csp_BiliGuard,0,0,,0,,,,"{""json"":""https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/19B1839_773_chuzhong_20250828171521929newMediaImage.txt""}","{""type"":""rect"",""ratio"":1.597}",,0
+1,高中教育,📚高中┃课堂📚,3,csp_BiliGuard,0,0,,0,,,,"{""json"":""https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/345A587_773_gaozhong_20250828171449997newMediaImage.txt""}","{""type"":""rect"",""ratio"":1.597}",,0
+1,SoAiHaiYin,🎠盘搜┃综合🎠,3,csp_SoAiHaiYinGuard,1,,,0,,,,,,,0
+1,SoAiPanSoo,🎠九七┃综合🎠,3,csp_SoAiPanSooGuard,1,,,0,,,,,,,0
+1,SoAiAiPanSo,🎠爱盘┃综合🎠,3,csp_SoAiAiPanSoGuard,1,,,0,,,,,,,0
+1,SoKaKa,🎠卡卡┃综合🎠,3,csp_SoKaKaGuard,1,,,0,,,,,,,0
+1,SoAiQuanPanGuard,🎠全盘┃综合🎠,3,csp_SoAiQuanPanGuard,1,,,0,,,,,,,0
+1,push_agent,推送,3,csp_PushGuard,1,,,0,,,,,,,0
