@@ -79,7 +79,9 @@ python verify.py --remote https://你的地址/config.json   # 对比线上版�
 
 ## 关于 spider（重要）
 
-**当前状态：已自托管，不再依赖第三方服务器。**
+**当前状态：已自托管 + 已完成离线解密，不依赖第三方服务器。**
+
+### 加固原包（运行时解密方案）
 
 spider 包（伪装成 jpg 的 ZIP/APK，1,080,721 字节）已放在 `spider/wexguard.bin`，通过本仓库 raw 地址对外提供：
 
@@ -87,26 +89,42 @@ spider 包（伪装成 jpg 的 ZIP/APK，1,080,721 字节）已放在 `spider/we
 https://raw.githubusercontent.com/WWOIVES/tybox-/main/spider/wexguard.bin
 ```
 
-`parts/settings.json` 里 `spider_file` 指向本地文件、`spider_public_url` 指向上面地址，构建脚本会自动计算 MD5（`27a4dc1c26a0a839ba248264a8e9245e`）。TVBox 下载这个包后，由包内 `wexguard_v8.so` 在设备上运行时解密 `wexshinidie.guard` 并加载真正的 spider DEX——**解密是运行时在电视/手机上完成的，不需要离线解出明文**。
+`parts/settings.json` 里 `spider_file` 指向本地文件、`spider_public_url` 指向上面地址，构建脚本会自动计算 MD5（`27a4dc1c26a0a839ba248264a8e9245e`）。TVBox 下载这个包后，由包内 `wexguard_v8.so` 在设备上运行时解密并加载真正的 spider DEX。
+
+### 明文解密产物（本仓库 `decrypted/`）
+
+加固载荷 `wexshinidie.guard` 已完成**纯静态离线解密**（无需 Android 设备/Frida），还原出未加固的明文 spider 包。产物在 `decrypted/`：
+
+| 文件 | 说明 |
+|---|---|
+| `decrypted/wex_spider_plaintext.zip` | 明文 spider 包，1,017,279 字节，MD5 `54421cc2828cc11b5530f378cebd8c9a`，ZIP CRC 全部校验通过 |
+| `decrypted/classes.dex` | 解压出的 DEX（2.21MB / 1217 类），直接对应原 spider 实现 |
+| `decrypted/assets/libwex_*.so` | 明文包内原生库 |
+| `decrypted/config_plain.json` | 去加固配置：97 处 `api` 由 `csp_*Guard` 还原为 `com.github.catvod.spider.*`，`spider` 指向明文包 |
+| `decrypted/guard_to_plain_map.json` | 85 条 `csp_XGuard → com.github.catvod.spider.X` 类名映射 |
+| `decrypted/解密报告.md` | 解密过程与校验结果 |
+
+明文包 raw 地址：
+
+```
+https://raw.githubusercontent.com/WWOIVES/tybox-/main/decrypted/wex_spider_plaintext.zip
+```
+
+解密方法（Unicorn 模拟执行）：用 unicorn 跑 `libwexguard_v8.so`，模拟 datadiv 字符串解码与 JNI 调用，`InputStream.read` 喂入密文、截获 `FileOutputStream.write` 得到明文。关键点：
+
+- datadiv 解码函数 `@0x1a44`；native 地址 `proxyInvoke=0x4634`、`getSpider=0x4f90`、`getLoader=0x5894`
+- JNI 表索引：`FindClass=6`、`GetMethodID=33`、`NewByteArray=176`、`CallIntMethodV=49`、`CallVoidMethodA=61`、`NewStringUTF=167`、`GetByteArrayElements=184`、`ReleaseByteArrayElements=192`、`GetArrayLength=171`
+- `ExceptionCheck`/`ExceptionClear` 必须返回 0；每 8000 万指令分段、按 8192B 块号去重
+- 完整脚本见 `analysis/sim_decrypt.py`（本仓库未收录 analysis 脚本，仅收录产物）
 
 ### 三档维护级别
 
 | 级别 | 做法 | 独立性 |
 |---|---|---|
-| 当前（中等） | spider 包已自托管到本仓库 | 不依赖原服务器，但仍用对方提供的加固二进制 |
-| 完全自主 | 自己写 CatVod spider（普通 Java 类，不用 Guard 加固），替换 `spider` 地址和 `api` 类名 | 完全自主可控 |
+| 当前（中等） | 加固包自托管 + 明文包解密产物已备齐 | 不依赖原服务器 |
+| 完全自主 | 用 `decrypted/classes.dex` 里的类名做参考，自己写普通 CatVod spider，替换 `spider` 地址和 `api` 类名 | 完全自主可控 |
 
-### 为什么不做离线解密
-
-`wexshinidie.guard` 是原生库加固的加密载荷，采用控制流平坦化 + 数据混淆（datadiv）：JNI_OnLoad 与 `getLoader`/`getSpider`/`proxyInvoke` 三个 native 方法都在 `.mytext` 段用不透明谓词打散成状态机。已经完成的静态分析：
-
-- 用 Unicorn 模拟 datadiv 解码，还原出全部 JNI 字符串（类名 `ProxyOrigin`/`InitOrigin`、方法签名、输出路径 `sharedb/config.db`）
-- 恢复出三个 native 函数地址：`proxyInvoke=0x4634`、`getSpider=0x4f90`、`getLoader=0x5894`
-- 确认 `.guard` 熵 7.99、自定义 `ff c9` 分块格式，解密密钥与算法都在混淆代码里
-
-离线还原解密算法需要动态脱壳（在 Android 设备上 Frida hook `getLoader` 导出解密后的 DEX），当前环境无 Java/模拟器/Frida，成本高。而自托管已经解决了"依赖第三方服务器"这个核心问题，所以这是当前最优解。
-
-完全自主时，`assets/wexshinidie.guard` 这类加密载荷不需要再解；那是原作者的加固方案，不是 TVBox 协议本身的要求。
+要在 TVBox 上切换到明文方案：用 `decrypted/config_plain.json` 作为配置，spider 填上面的明文包 raw 地址即可。建议先在设备上实测通过再正式切换。
 
 ## 上线
 
