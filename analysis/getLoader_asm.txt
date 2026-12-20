@@ -1,0 +1,1280 @@
+00005894: stp        x28, x27, [sp, #-0x60]!
+00005898: stp        x26, x25, [sp, #0x10]
+0000589c: stp        x24, x23, [sp, #0x20]
+000058a0: stp        x22, x21, [sp, #0x30]
+000058a4: stp        x20, x19, [sp, #0x40]
+000058a8: stp        x29, x30, [sp, #0x50]
+000058ac: add        x29, sp, #0x50
+000058b0: sub        sp, sp, #0x2d0
+000058b4: mrs        x8, tpidr_el0
+000058b8: stp        x2, x8, [sp, #0x88]
+000058bc: ldr        x8, [x8, #0x28]
+000058c0: sub        x9, x29, #0x80
+000058c4: mov        x20, x0
+000058c8: sub        x0, x29, #0x80
+000058cc: stur       x8, [x29, #-0x60]
+000058d0: str        x9, [sp, #0x98]
+000058d4: ldr        x8, [sp, #0x98]
+000058d8: bl         #0xd20
+000058dc: ldur       x8, [x29, #-0x80]
+000058e0: sub        x0, x29, #0x78
+000058e4: stur       x8, [x29, #-0x78]
+000058e8: bl         #0xd80
+000058ec: adrp       x2, #0xc000
+000058f0: mov        x3, x0
+000058f4: add        x2, x2, #0x50
+000058f8: sub        x0, x29, #0x6c
+000058fc: mov        w1, #9
+00005900: bl         #0xd40
+00005904: sub        x0, x29, #0x6c
+00005908: bl         #0xd70
+0000590c: mov        x8, #0x8533
+00005910: movk       x8, #0x50ec, lsl #16
+00005914: movk       x8, #0x25f3, lsl #32
+00005918: movk       x8, #0xf971, lsl #48
+0000591c: sub        x9, x0, x8
+00005920: add        x9, x9, #1
+00005924: add        x0, x9, x8
+00005928: bl         #0xd90
+0000592c: sub        x1, x29, #0x6c
+00005930: bl         #0xdb0
+00005934: bl         #0xd00
+00005938: mov        w28, #0xe670
+0000593c: mov        w26, #0xdb29
+00005940: mov        w23, #0x3411
+00005944: mov        w25, #0x4f61
+00005948: adrp       x22, #0xc000
+0000594c: adrp       x27, #0xc000
+00005950: adrp       x19, #0xc000
+00005954: mov        w24, #0x1ee6
+00005958: mov        w21, #0x6fb6
+0000595c: movk       w28, #0xfea9, lsl #16
+00005960: movk       w26, #0xbdd2, lsl #16
+00005964: movk       w23, #0xa4a7, lsl #16
+00005968: movk       w25, #0x394e, lsl #16
+0000596c: add        x22, x22, #0x270
+00005970: add        x27, x27, #0x288
+00005974: add        x19, x19, #0x290
+00005978: movk       w24, #0x1505, lsl #16
+0000597c: movk       w21, #0xc8eb, lsl #16
+00005980: str        w0, [sp, #0xa4]
+00005984: b          #0x5990
+00005988: mov        x0, x20
+0000598c: blr        x8
+00005990: cmp        w21, w28
+00005994: b.le       #0x5a94
+00005998: cmp        w21, w25
+0000599c: b.gt       #0x5b8c
+000059a0: mov        w8, #0xbe3f
+000059a4: movk       w8, #0x12ef, lsl #16
+000059a8: cmp        w21, w8
+000059ac: b.gt       #0x5d2c
+000059b0: mov        w8, #0x9302
+000059b4: movk       w8, #0x5c0, lsl #16
+000059b8: cmp        w21, w8
+000059bc: b.le       #0x60bc
+000059c0: mov        w8, #0xe01e
+000059c4: movk       w8, #0xa17, lsl #16
+000059c8: cmp        w21, w8
+000059cc: b.le       #0x659c
+000059d0: mov        w8, #0x480
+000059d4: movk       w8, #0xdc6, lsl #16
+000059d8: cmp        w21, w8
+000059dc: b.gt       #0x6b60
+000059e0: mov        w8, #0x1294
+000059e4: movk       w8, #0xb10, lsl #16
+000059e8: cmp        w21, w8
+000059ec: b.gt       #0x82d0
+000059f0: mov        w8, #0xe01f
+000059f4: movk       w8, #0xa17, lsl #16
+000059f8: cmp        w21, w8
+000059fc: b.eq       #0xa588
+00005a00: mov        w8, #0x1d20
+00005a04: movk       w8, #0xa57, lsl #16
+00005a08: cmp        w21, w8
+00005a0c: b.ne       #0x5990
+00005a10: ldr        x8, [x20]
+00005a14: mov        x0, x20
+00005a18: ldr        x8, [x8, #0x128]
+00005a1c: ldr        x2, [sp, #0xb8]
+00005a20: ldr        x1, [sp, #0x150]
+00005a24: blr        x8
+00005a28: adrp       x8, #0xb000
+00005a2c: ldr        x8, [x8, #0xfb8]
+00005a30: adrp       x9, #0xb000
+00005a34: tst        w0, #0xff
+00005a38: cset       w10, ne
+00005a3c: ldr        w8, [x8]
+00005a40: ldr        x9, [x9, #0xfe8]
+00005a44: sturb      w10, [x29, #-0xf1]
+00005a48: sub        w10, w8, #1
+00005a4c: ldr        w9, [x9]
+00005a50: mul        w8, w10, w8
+00005a54: mvn        w8, w8
+00005a58: orr        w8, w8, #0xfffffffe
+00005a5c: cmn        w8, #1
+00005a60: cset       w8, eq
+00005a64: cmp        w9, #0xa
+00005a68: cset       w9, lt
+00005a6c: and        w10, w9, w8
+00005a70: eor        w8, w9, w8
+00005a74: orr        w8, w10, w8
+00005a78: cmp        w8, #0
+00005a7c: mov        w8, #0x1b2
+00005a80: mov        w9, #0x4af1
+00005a84: movk       w8, #0x1ee3, lsl #16
+00005a88: movk       w9, #0x4e3, lsl #16
+00005a8c: csel       w21, w9, w8, ne
+00005a90: b          #0x5990
+00005a94: cmp        w21, w26
+00005a98: b.gt       #0x5c14
+00005a9c: cmp        w21, w23
+00005aa0: b.gt       #0x5ca0
+00005aa4: mov        w8, #0x5cff
+00005aa8: movk       w8, #0x99c7, lsl #16
+00005aac: cmp        w21, w8
+00005ab0: b.le       #0x5f5c
+00005ab4: mov        w8, #0x1449
+00005ab8: movk       w8, #0x9e88, lsl #16
+00005abc: cmp        w21, w8
+00005ac0: b.le       #0x6440
+00005ac4: mov        w8, #0xbf19
+00005ac8: movk       w8, #0xa169, lsl #16
+00005acc: cmp        w21, w8
+00005ad0: b.gt       #0x6a80
+00005ad4: mov        w8, #0xcd88
+00005ad8: movk       w8, #0x9ed5, lsl #16
+00005adc: cmp        w21, w8
+00005ae0: b.gt       #0x8170
+00005ae4: mov        w8, #0x144a
+00005ae8: movk       w8, #0x9e88, lsl #16
+00005aec: cmp        w21, w8
+00005af0: b.eq       #0xa238
+00005af4: mov        w8, #0xc02d
+00005af8: movk       w8, #0x9ea5, lsl #16
+00005afc: cmp        w21, w8
+00005b00: b.ne       #0x5990
+00005b04: ldr        x8, [sp, #0x1c0]
+00005b08: mov        w9, #4
+00005b0c: mov        w11, #0xc54c
+00005b10: movk       w11, #0xa04a, lsl #16
+00005b14: strb       w9, [x8]
+00005b18: adrp       x8, #0xb000
+00005b1c: ldr        x8, [x8, #0xfb8]
+00005b20: adrp       x9, #0xb000
+00005b24: ldr        w8, [x8]
+00005b28: ldr        x9, [x9, #0xfe8]
+00005b2c: add        w10, w8, w11
+00005b30: sub        w10, w10, #1
+00005b34: ldr        w9, [x9]
+00005b38: sub        w10, w10, w11
+00005b3c: mul        w8, w10, w8
+00005b40: eor        w10, w8, #0xfffffffe
+00005b44: tst        w10, w8
+00005b48: cset       w8, ne
+00005b4c: cset       w10, eq
+00005b50: cmp        w9, #9
+00005b54: cset       w11, gt
+00005b58: cmp        w9, #0xa
+00005b5c: cset       w9, lt
+00005b60: orr        w8, w11, w8
+00005b64: eor        w9, w9, w10
+00005b68: eor        w8, w8, #1
+00005b6c: orr        w8, w9, w8
+00005b70: cmp        w8, #0
+00005b74: mov        w8, #0x4f62
+00005b78: mov        w9, #0xebc2
+00005b7c: movk       w8, #0x394e, lsl #16
+00005b80: movk       w9, #0x4599, lsl #16
+00005b84: csel       w21, w9, w8, ne
+00005b88: b          #0x5990
+00005b8c: mov        w8, #0x243a
+00005b90: movk       w8, #0x5a0d, lsl #16
+00005b94: cmp        w21, w8
+00005b98: b.gt       #0x5da8
+00005b9c: mov        w8, #0x94c7
+00005ba0: movk       w8, #0x49ee, lsl #16
+00005ba4: cmp        w21, w8
+00005ba8: b.le       #0x6134
+00005bac: mov        w8, #0xc4d1
+00005bb0: movk       w8, #0x5243, lsl #16
+00005bb4: cmp        w21, w8
+00005bb8: b.le       #0x663c
+00005bbc: mov        w8, #0x1d52
+00005bc0: movk       w8, #0x5793, lsl #16
+00005bc4: cmp        w21, w8
+00005bc8: b.gt       #0x6bec
+00005bcc: mov        w8, #0x65b4
+00005bd0: movk       w8, #0x5535, lsl #16
+00005bd4: cmp        w21, w8
+00005bd8: b.gt       #0x82fc
+00005bdc: mov        w8, #0xc4d2
+00005be0: movk       w8, #0x5243, lsl #16
+00005be4: cmp        w21, w8
+00005be8: b.eq       #0xa5b0
+00005bec: mov        w8, #0x6628
+00005bf0: movk       w8, #0x5465, lsl #16
+00005bf4: cmp        w21, w8
+00005bf8: b.ne       #0x5990
+00005bfc: str        wzr, [sp, #0x7c]
+00005c00: ldur       x8, [x29, #-0xe0]
+00005c04: mov        w21, #0xfc80
+00005c08: movk       w21, #0xba33, lsl #16
+00005c0c: str        x8, [sp, #0x70]
+00005c10: b          #0x5990
+00005c14: mov        w8, #0xdd5d
+00005c18: movk       w8, #0xe07b, lsl #16
+00005c1c: cmp        w21, w8
+00005c20: b.gt       #0x5e18
+00005c24: mov        w8, #0xd903
+00005c28: movk       w8, #0xcdc7, lsl #16
+00005c2c: cmp        w21, w8
+00005c30: b.le       #0x6358
+00005c34: mov        w8, #0xfeea
+00005c38: movk       w8, #0xd7b9, lsl #16
+00005c3c: cmp        w21, w8
+00005c40: b.le       #0x6928
+00005c44: mov        w8, #0x52b6
+00005c48: movk       w8, #0xdf28, lsl #16
+00005c4c: cmp        w21, w8
+00005c50: b.gt       #0x6d14
+00005c54: mov        w8, #0xde1f
+00005c58: movk       w8, #0xdd8f, lsl #16
+00005c5c: cmp        w21, w8
+00005c60: b.gt       #0x8634
+00005c64: mov        w8, #0xfeeb
+00005c68: movk       w8, #0xd7b9, lsl #16
+00005c6c: cmp        w21, w8
+00005c70: b.eq       #0xa918
+00005c74: mov        w8, #0xae2d
+00005c78: movk       w8, #0xd8ea, lsl #16
+00005c7c: cmp        w21, w8
+00005c80: b.ne       #0x5990
+00005c84: ldr        x8, [x20]
+00005c88: mov        w21, #0x9cca
+00005c8c: movk       w21, #0xef26, lsl #16
+00005c90: ldr        x8, [x8, #0x128]
+00005c94: ldr        x1, [sp, #0x150]
+00005c98: ldr        x2, [sp, #0x160]
+00005c9c: b          #0xa050
+00005ca0: mov        w8, #0xf9e2
+00005ca4: movk       w8, #0xaee8, lsl #16
+00005ca8: cmp        w21, w8
+00005cac: b.le       #0x6028
+00005cb0: mov        w8, #0x3ce4
+00005cb4: movk       w8, #0xb666, lsl #16
+00005cb8: cmp        w21, w8
+00005cbc: b.le       #0x64fc
+00005cc0: mov        w8, #0xfc7f
+00005cc4: movk       w8, #0xba33, lsl #16
+00005cc8: cmp        w21, w8
+00005ccc: b.gt       #0x6b14
+00005cd0: mov        w8, #0xb7cd
+00005cd4: movk       w8, #0xb86e, lsl #16
+00005cd8: cmp        w21, w8
+00005cdc: b.gt       #0x81a4
+00005ce0: mov        w8, #0x3ce5
+00005ce4: movk       w8, #0xb666, lsl #16
+00005ce8: cmp        w21, w8
+00005cec: b.eq       #0xa2c4
+00005cf0: mov        w8, #0x27ac
+00005cf4: movk       w8, #0xb7cb, lsl #16
+00005cf8: cmp        w21, w8
+00005cfc: b.ne       #0x5990
+00005d00: ldr        x8, [x20]
+00005d04: mov        x0, x20
+00005d08: ldr        x8, [x8, #0x720]
+00005d0c: blr        x8
+00005d10: mov        w8, #0xdb2a
+00005d14: mov        w9, #0xc29d
+00005d18: tst        w0, #0xff
+00005d1c: movk       w8, #0xbdd2, lsl #16
+00005d20: movk       w9, #0xcd4e, lsl #16
+00005d24: csel       w21, w9, w8, eq
+00005d28: b          #0x5990
+00005d2c: mov        w8, #0x4135
+00005d30: movk       w8, #0x2527, lsl #16
+00005d34: cmp        w21, w8
+00005d38: b.le       #0x61c0
+00005d3c: mov        w8, #0xeece
+00005d40: movk       w8, #0x2d4f, lsl #16
+00005d44: cmp        w21, w8
+00005d48: b.le       #0x6688
+00005d4c: mov        w8, #0x4400
+00005d50: movk       w8, #0x3384, lsl #16
+00005d54: cmp        w21, w8
+00005d58: b.gt       #0x6c28
+00005d5c: mov        w8, #0xe994
+00005d60: movk       w8, #0x326f, lsl #16
+00005d64: cmp        w21, w8
+00005d68: b.gt       #0x8334
+00005d6c: mov        w8, #0xeecf
+00005d70: movk       w8, #0x2d4f, lsl #16
+00005d74: cmp        w21, w8
+00005d78: b.eq       #0xa5e4
+00005d7c: mov        w8, #0xdcbf
+00005d80: movk       w8, #0x326a, lsl #16
+00005d84: cmp        w21, w8
+00005d88: b.ne       #0x5990
+00005d8c: ldr        x8, [x20]
+00005d90: mov        w21, #0x71a8
+00005d94: movk       w21, #0x109b, lsl #16
+00005d98: ldr        x8, [x8, #0x128]
+00005d9c: ldr        x1, [sp, #0x150]
+00005da0: ldur       x2, [x29, #-0x100]
+00005da4: b          #0xa050
+00005da8: mov        w8, #0xa3fb
+00005dac: movk       w8, #0x7001, lsl #16
+00005db0: cmp        w21, w8
+00005db4: b.le       #0x627c
+00005db8: mov        w8, #0x5287
+00005dbc: movk       w8, #0x7a5e, lsl #16
+00005dc0: cmp        w21, w8
+00005dc4: b.le       #0x66dc
+00005dc8: mov        w8, #0xb246
+00005dcc: movk       w8, #0x7dec, lsl #16
+00005dd0: cmp        w21, w8
+00005dd4: b.gt       #0x6c68
+00005dd8: mov        w8, #0x11de
+00005ddc: movk       w8, #0x7d7f, lsl #16
+00005de0: cmp        w21, w8
+00005de4: b.gt       #0x83a4
+00005de8: mov        w8, #0x5288
+00005dec: movk       w8, #0x7a5e, lsl #16
+00005df0: cmp        w21, w8
+00005df4: b.eq       #0xa5f8
+00005df8: mov        w8, #0x3b89
+00005dfc: movk       w8, #0x7ae0, lsl #16
+00005e00: cmp        w21, w8
+00005e04: b.ne       #0x5990
+00005e08: mov        w21, #0xf7e1
+00005e0c: str        wzr, [sp, #0x34]
+00005e10: movk       w21, #0xa619, lsl #16
+00005e14: b          #0x5990
+00005e18: mov        w8, #0x9cc9
+00005e1c: movk       w8, #0xef26, lsl #16
+00005e20: cmp        w21, w8
+00005e24: b.le       #0x5eb0
+00005e28: mov        w8, #0xaacd
+00005e2c: movk       w8, #0xf2bf, lsl #16
+00005e30: cmp        w21, w8
+00005e34: b.gt       #0x6a20
+00005e38: mov        w8, #0xe4b8
+00005e3c: movk       w8, #0xf143, lsl #16
+00005e40: cmp        w21, w8
+00005e44: b.eq       #0xaa40
+00005e48: mov        w8, #0x9cca
+00005e4c: movk       w8, #0xef26, lsl #16
+00005e50: cmp        w21, w8
+00005e54: b.eq       #0xa9d0
+00005e58: mov        w8, #0xa695
+00005e5c: movk       w8, #0xef52, lsl #16
+00005e60: cmp        w21, w8
+00005e64: b.ne       #0x5990
+00005e68: ldr        x8, [x20]
+00005e6c: adrp       x2, #0xc000
+00005e70: adrp       x3, #0xc000
+00005e74: mov        x0, x20
+00005e78: ldr        x8, [x8, #0x108]
+00005e7c: ldr        x1, [sp, #0xa8]
+00005e80: add        x2, x2, #0x400
+00005e84: add        x3, x3, #0x40c
+00005e88: blr        x8
+00005e8c: str        x0, [sp, #0x160]
+00005e90: ldr        x8, [sp, #0x160]
+00005e94: mov        w9, #0x9cca
+00005e98: movk       w9, #0xef26, lsl #16
+00005e9c: cmp        x8, #0
+00005ea0: mov        w8, #0xae2d
+00005ea4: movk       w8, #0xd8ea, lsl #16
+00005ea8: csel       w21, w9, w8, eq
+00005eac: b          #0x5990
+00005eb0: mov        w8, #0xa51d
+00005eb4: movk       w8, #0xe88f, lsl #16
+00005eb8: cmp        w21, w8
+00005ebc: b.gt       #0x654c
+00005ec0: mov        w8, #0x8969
+00005ec4: movk       w8, #0xe500, lsl #16
+00005ec8: cmp        w21, w8
+00005ecc: b.le       #0x6de8
+00005ed0: mov        w8, #0x65f1
+00005ed4: movk       w8, #0xe5f0, lsl #16
+00005ed8: cmp        w21, w8
+00005edc: b.gt       #0x7964
+00005ee0: mov        w8, #0x896a
+00005ee4: movk       w8, #0xe500, lsl #16
+00005ee8: cmp        w21, w8
+00005eec: b.eq       #0x88ec
+00005ef0: mov        w8, #0x444e
+00005ef4: movk       w8, #0xe56c, lsl #16
+00005ef8: cmp        w21, w8
+00005efc: b.ne       #0x5990
+00005f00: adrp       x8, #0xb000
+00005f04: ldr        x8, [x8, #0xfb8]
+00005f08: adrp       x9, #0xb000
+00005f0c: ldr        w8, [x8]
+00005f10: ldr        x9, [x9, #0xfe8]
+00005f14: sub        w10, w8, #1
+00005f18: ldr        w9, [x9]
+00005f1c: mul        w8, w10, w8
+00005f20: eor        w10, w8, #0xfffffffe
+00005f24: tst        w10, w8
+00005f28: cset       w8, eq
+00005f2c: cmp        w9, #0xa
+00005f30: cset       w9, lt
+00005f34: and        w10, w9, w8
+00005f38: eor        w8, w9, w8
+00005f3c: orr        w8, w10, w8
+00005f40: cmp        w8, #0
+00005f44: mov        w8, #0x530b
+00005f48: mov        w9, #0x1d53
+00005f4c: movk       w8, #0x832d, lsl #16
+00005f50: movk       w9, #0x5793, lsl #16
+00005f54: csel       w21, w8, w9, ne
+00005f58: b          #0x5990
+00005f5c: mov        w8, #0x3124
+00005f60: movk       w8, #0x8f15, lsl #16
+00005f64: cmp        w21, w8
+00005f68: b.gt       #0x672c
+00005f6c: mov        w8, #0x11fa
+00005f70: movk       w8, #0x89a4, lsl #16
+00005f74: cmp        w21, w8
+00005f78: b.le       #0x718c
+00005f7c: mov        w8, #0x5f67
+00005f80: movk       w8, #0x8e5c, lsl #16
+00005f84: cmp        w21, w8
+00005f88: b.gt       #0x7b8c
+00005f8c: mov        w8, #0x11fb
+00005f90: movk       w8, #0x89a4, lsl #16
+00005f94: cmp        w21, w8
+00005f98: b.eq       #0x9170
+00005f9c: mov        w8, #0xe2d2
+00005fa0: movk       w8, #0x8e26, lsl #16
+00005fa4: cmp        w21, w8
+00005fa8: b.ne       #0x5990
+00005fac: adrp       x8, #0xb000
+00005fb0: ldr        x8, [x8, #0xfb8]
+00005fb4: adrp       x9, #0xb000
+00005fb8: mov        w11, #0xd350
+00005fbc: movk       w11, #0x115f, lsl #16
+00005fc0: ldr        w8, [x8]
+00005fc4: ldr        x9, [x9, #0xfe8]
+00005fc8: sub        w10, w8, w11
+00005fcc: sub        w10, w10, #1
+00005fd0: ldr        w9, [x9]
+00005fd4: add        w10, w10, w11
+00005fd8: mul        w8, w10, w8
+00005fdc: eor        w10, w8, #0xfffffffe
+00005fe0: tst        w10, w8
+00005fe4: cset       w8, ne
+00005fe8: cset       w10, eq
+00005fec: cmp        w9, #9
+00005ff0: cset       w11, gt
+00005ff4: cmp        w9, #0xa
+00005ff8: cset       w9, lt
+00005ffc: orr        w8, w11, w8
+00006000: eor        w9, w9, w10
+00006004: eor        w8, w8, #1
+00006008: orr        w8, w9, w8
+0000600c: cmp        w8, #0
+00006010: mov        w8, #0x48a4
+00006014: mov        w9, #0x65f2
+00006018: movk       w8, #0xc5f8, lsl #16
+0000601c: movk       w9, #0xe5f0, lsl #16
+00006020: csel       w21, w9, w8, ne
+00006024: b          #0x5990
+00006028: mov        w8, #0xa6b4
+0000602c: movk       w8, #0xaa41, lsl #16
+00006030: cmp        w21, w8
+00006034: b.gt       #0x678c
+00006038: mov        w8, #0x4516
+0000603c: movk       w8, #0xa699, lsl #16
+00006040: cmp        w21, w8
+00006044: b.le       #0x721c
+00006048: mov        w8, #0x9452
+0000604c: movk       w8, #0xa9ae, lsl #16
+00006050: cmp        w21, w8
+00006054: b.gt       #0x7bc8
+00006058: mov        w8, #0x4517
+0000605c: movk       w8, #0xa699, lsl #16
+00006060: cmp        w21, w8
+00006064: b.eq       #0x91a0
+00006068: mov        w8, #0xfea1
+0000606c: movk       w8, #0xa71f, lsl #16
+00006070: cmp        w21, w8
+00006074: b.ne       #0x5990
+00006078: ldr        x8, [x20]
+0000607c: mov        x0, x20
+00006080: ldr        x8, [x8, #0x88]
+00006084: blr        x8
+00006088: ldr        x8, [x20]
+0000608c: mov        x0, x20
+00006090: ldr        x8, [x8, #0x128]
+00006094: ldr        x2, [sp, #0xb8]
+00006098: ldr        x1, [sp, #0x150]
+0000609c: blr        x8
+000060a0: mov        w8, #0xcd89
+000060a4: mov        w9, #0x579b
+000060a8: tst        w0, #0xff
+000060ac: movk       w8, #0x9ed5, lsl #16
+000060b0: movk       w9, #0xcc6e, lsl #16
+000060b4: csel       w21, w8, w9, eq
+000060b8: b          #0x5990
+000060bc: mov        w8, #0x581d
+000060c0: movk       w8, #0x1a2, lsl #16
+000060c4: cmp        w21, w8
+000060c8: b.gt       #0x67ec
+000060cc: mov        w8, #0x29b1
+000060d0: movk       w8, #0xb, lsl #16
+000060d4: cmp        w21, w8
+000060d8: b.le       #0x7330
+000060dc: mov        w8, #0xab99
+000060e0: movk       w8, #0x12a, lsl #16
+000060e4: cmp        w21, w8
+000060e8: b.gt       #0x7d18
+000060ec: mov        w8, #0x29b2
+000060f0: movk       w8, #0xb, lsl #16
+000060f4: cmp        w21, w8
+000060f8: b.eq       #0x91b0
+000060fc: mov        w8, #0x5ab1
+00006100: movk       w8, #0xf9, lsl #16
+00006104: cmp        w21, w8
+00006108: b.ne       #0x5990
+0000610c: ldrb       w8, [sp, #0x145]
+00006110: ldr        x9, [sp, #0x138]
+00006114: cmp        w8, #0
+00006118: str        x9, [sp, #0x68]
+0000611c: mov        w8, #0xec71
+00006120: mov        w9, #0x7aa8
+00006124: movk       w8, #0x7e92, lsl #16
+00006128: movk       w9, #0x36f2, lsl #16
+0000612c: csel       w21, w9, w8, ne
+00006130: b          #0x5990
+00006134: mov        w8, #0xd199
+00006138: movk       w8, #0x3f4e, lsl #16
+0000613c: cmp        w21, w8
+00006140: b.gt       #0x683c
+00006144: mov        w8, #0xc35b
+00006148: movk       w8, #0x3bd5, lsl #16
+0000614c: cmp        w21, w8
+00006150: b.le       #0x73ec
+00006154: mov        w8, #0x281
+00006158: movk       w8, #0x3e8f, lsl #16
+0000615c: cmp        w21, w8
+00006160: b.gt       #0x7d48
+00006164: mov        w8, #0xc35c
+00006168: movk       w8, #0x3bd5, lsl #16
+0000616c: cmp        w21, w8
+00006170: b.eq       #0x91c4
+00006174: mov        w8, #0xd0f0
+00006178: movk       w8, #0x3d6d, lsl #16
+0000617c: cmp        w21, w8
+00006180: b.ne       #0x5990
+00006184: ldursw     x8, [x29, #-0xd4]
+00006188: ldr        x9, [sp, #0x1b0]
+0000618c: add        x8, x9, x8
+00006190: str        x8, [sp, #0x1c0]
+00006194: ldr        x8, [sp, #0x1c0]
+00006198: mov        w9, #0x8fb1
+0000619c: movk       w9, #0x627c, lsl #16
+000061a0: ldrsb      w8, [x8]
+000061a4: str        w8, [sp, #0x1c8]
+000061a8: ldr        w8, [sp, #0x1c8]
+000061ac: cmp        w8, #8
+000061b0: mov        w8, #0x9303
+000061b4: movk       w8, #0x5c0, lsl #16
+000061b8: csel       w21, w9, w8, eq
+000061bc: b          #0x5990
+000061c0: mov        w8, #0xf65
+000061c4: movk       w8, #0x19aa, lsl #16
+000061c8: cmp        w21, w8
+000061cc: b.gt       #0x6888
+000061d0: mov        w8, #0x51e6
+000061d4: movk       w8, #0x1516, lsl #16
+000061d8: cmp        w21, w8
+000061dc: b.le       #0x7428
+000061e0: mov        w8, #0xfdc2
+000061e4: movk       w8, #0x1635, lsl #16
+000061e8: cmp        w21, w8
+000061ec: b.gt       #0x7d88
+000061f0: mov        w8, #0x51e7
+000061f4: movk       w8, #0x1516, lsl #16
+000061f8: cmp        w21, w8
+000061fc: b.eq       #0x91d0
+00006200: mov        w8, #0x47af
+00006204: movk       w8, #0x15e4, lsl #16
+00006208: cmp        w21, w8
+0000620c: b.ne       #0x5990
+00006210: ldr        x8, [x20]
+00006214: adrp       x2, #0xc000
+00006218: adrp       x3, #0xc000
+0000621c: mov        x0, x20
+00006220: ldr        x8, [x8, #0x388]
+00006224: ldr        x1, [sp, #0x210]
+00006228: add        x2, x2, #0x474
+0000622c: add        x3, x3, #0x480
+00006230: blr        x8
+00006234: ldr        x8, [x20]
+00006238: mov        x2, x0
+0000623c: mov        x0, x20
+00006240: ldr        x8, [x8, #0x468]
+00006244: ldr        x1, [sp, #0x210]
+00006248: ldr        x3, [sp, #0x88]
+0000624c: blr        x8
+00006250: ldr        x8, [x20]
+00006254: mov        x0, x20
+00006258: ldr        x8, [x8, #0x720]
+0000625c: blr        x8
+00006260: mov        w8, #0xba0
+00006264: mov        w9, #0x6794
+00006268: tst        w0, #0xff
+0000626c: movk       w8, #0x875e, lsl #16
+00006270: movk       w9, #0xb145, lsl #16
+00006274: csel       w21, w8, w9, eq
+00006278: b          #0x5990
+0000627c: mov        w8, #0xf067
+00006280: movk       w8, #0x62cf, lsl #16
+00006284: cmp        w21, w8
+00006288: b.gt       #0x68dc
+0000628c: mov        w8, #0xfc81
+00006290: movk       w8, #0x5c70, lsl #16
+00006294: cmp        w21, w8
+00006298: b.le       #0x7544
+0000629c: mov        w8, #0x8369
+000062a0: movk       w8, #0x5fa4, lsl #16
+000062a4: cmp        w21, w8
+000062a8: b.gt       #0x7e20
+000062ac: mov        w8, #0xfc82
+000062b0: movk       w8, #0x5c70, lsl #16
+000062b4: cmp        w21, w8
+000062b8: b.eq       #0x9240
+000062bc: mov        w8, #0xdf8c
+000062c0: movk       w8, #0x5f05, lsl #16
+000062c4: cmp        w21, w8
+000062c8: b.ne       #0x5990
+000062cc: ldr        x8, [x20]
+000062d0: mov        x0, x20
+000062d4: ldr        x8, [x8, #0x720]
+000062d8: blr        x8
+000062dc: adrp       x8, #0xb000
+000062e0: ldr        x8, [x8, #0xfb8]
+000062e4: tst        w0, #0xff
+000062e8: adrp       x9, #0xb000
+000062ec: mov        w11, #0xb4c
+000062f0: ldr        w8, [x8]
+000062f4: ldr        x9, [x9, #0xfe8]
+000062f8: cset       w10, ne
+000062fc: movk       w11, #0x81c3, lsl #16
+00006300: strb       w10, [sp, #0x197]
+00006304: sub        w10, w8, w11
+00006308: sub        w10, w10, #1
+0000630c: add        w10, w10, w11
+00006310: ldr        w9, [x9]
+00006314: mul        w8, w10, w8
+00006318: mvn        w8, w8
+0000631c: orr        w8, w8, #0xfffffffe
+00006320: cmn        w8, #1
+00006324: cset       w8, eq
+00006328: cmp        w9, #0xa
+0000632c: cset       w9, lt
+00006330: and        w10, w9, w8
+00006334: eor        w8, w9, w8
+00006338: orr        w8, w10, w8
+0000633c: cmp        w8, #0
+00006340: mov        w8, #0x3125
+00006344: mov        w9, #0xa78a
+00006348: movk       w8, #0x8f15, lsl #16
+0000634c: movk       w9, #0x23c6, lsl #16
+00006350: csel       w21, w9, w8, ne
+00006354: b          #0x5990
+00006358: mov        w8, #0xe0e5
+0000635c: movk       w8, #0xc535, lsl #16
+00006360: cmp        w21, w8
+00006364: b.gt       #0x6978
+00006368: mov        w8, #0x1f3f
+0000636c: movk       w8, #0xc11f, lsl #16
+00006370: cmp        w21, w8
+00006374: b.le       #0x784c
+00006378: mov        w8, #0x5ae7
+0000637c: movk       w8, #0xc289, lsl #16
+00006380: cmp        w21, w8
+00006384: b.gt       #0x80e8
+00006388: mov        w8, #0x1f40
+0000638c: movk       w8, #0xc11f, lsl #16
+00006390: cmp        w21, w8
+00006394: b.eq       #0x9b64
+00006398: mov        w8, #0x8291
+0000639c: movk       w8, #0xc24f, lsl #16
+000063a0: cmp        w21, w8
+000063a4: b.ne       #0x5990
+000063a8: ldr        x8, [x20]
+000063ac: mov        x0, x20
+000063b0: ldr        x8, [x8, #0x720]
+000063b4: blr        x8
+000063b8: adrp       x8, #0xb000
+000063bc: ldr        x8, [x8, #0xfb8]
+000063c0: adrp       x9, #0xb000
+000063c4: tst        w0, #0xff
+000063c8: mov        w11, #0x84f1
+000063cc: ldr        w8, [x8]
+000063d0: ldr        x9, [x9, #0xfe8]
+000063d4: cset       w10, ne
+000063d8: movk       w11, #0xc042, lsl #16
+000063dc: strb       w10, [sp, #0x145]
+000063e0: sub        w10, w8, w11
+000063e4: sub        w10, w10, #1
+000063e8: ldr        w9, [x9]
+000063ec: add        w10, w10, w11
+000063f0: mul        w8, w10, w8
+000063f4: eor        w10, w8, #0xfffffffe
+000063f8: tst        w10, w8
+000063fc: cset       w8, ne
+00006400: cset       w10, eq
+00006404: cmp        w9, #9
+00006408: cset       w11, gt
+0000640c: cmp        w9, #0xa
+00006410: cset       w9, lt
+00006414: orr        w8, w11, w8
+00006418: eor        w9, w9, w10
+0000641c: eor        w8, w8, #1
+00006420: orr        w8, w9, w8
+00006424: cmp        w8, #0
+00006428: mov        w8, #0x105b
+0000642c: mov        w9, #0x5ab1
+00006430: movk       w8, #0x336, lsl #16
+00006434: movk       w9, #0xf9, lsl #16
+00006438: csel       w21, w9, w8, ne
+0000643c: b          #0x5990
+00006440: mov        w8, #0xef8
+00006444: movk       w8, #0x9b63, lsl #16
+00006448: cmp        w21, w8
+0000644c: b.le       #0x6e60
+00006450: mov        w8, #0x9ef1
+00006454: movk       w8, #0x9cc7, lsl #16
+00006458: cmp        w21, w8
+0000645c: b.gt       #0x7994
+00006460: mov        w8, #0xef9
+00006464: movk       w8, #0x9b63, lsl #16
+00006468: cmp        w21, w8
+0000646c: b.eq       #0x8968
+00006470: mov        w8, #0x6f41
+00006474: movk       w8, #0x9c01, lsl #16
+00006478: cmp        w21, w8
+0000647c: b.ne       #0x5990
+00006480: adrp       x8, #0xb000
+00006484: ldr        x8, [x8, #0xfb8]
+00006488: adrp       x9, #0xb000
+0000648c: mov        w11, #0x999c
+00006490: movk       w11, #0x473f, lsl #16
+00006494: ldr        w8, [x8]
+00006498: ldr        x9, [x9, #0xfe8]
+0000649c: sub        w10, w8, w11
+000064a0: sub        w10, w10, #1
+000064a4: ldr        w9, [x9]
+000064a8: add        w10, w10, w11
+000064ac: mul        w8, w10, w8
+000064b0: eor        w10, w8, #0xfffffffe
+000064b4: tst        w10, w8
+000064b8: cset       w8, ne
+000064bc: cset       w10, eq
+000064c0: cmp        w9, #9
+000064c4: cset       w11, gt
+000064c8: cmp        w9, #0xa
+000064cc: cset       w9, lt
+000064d0: orr        w8, w11, w8
+000064d4: eor        w9, w9, w10
+000064d8: eor        w8, w8, #1
+000064dc: orr        w8, w9, w8
+000064e0: cmp        w8, #0
+000064e4: mov        w8, #0x4cf5
+000064e8: mov        w9, #0x1295
+000064ec: movk       w8, #0xacc3, lsl #16
+000064f0: movk       w9, #0xb10, lsl #16
+000064f4: csel       w21, w9, w8, ne
+000064f8: b          #0x5990
+000064fc: mov        w8, #0x9133
+00006500: movk       w8, #0xb212, lsl #16
+00006504: cmp        w21, w8
+00006508: b.le       #0x6e9c
+0000650c: mov        w8, #0xc862
+00006510: movk       w8, #0xb46e, lsl #16
+00006514: cmp        w21, w8
+00006518: b.gt       #0x79c4
+0000651c: mov        w8, #0x9134
+00006520: movk       w8, #0xb212, lsl #16
+00006524: cmp        w21, w8
+00006528: b.eq       #0x8988
+0000652c: mov        w8, #0xc804
+00006530: movk       w8, #0xb323, lsl #16
+00006534: cmp        w21, w8
+00006538: b.ne       #0x5990
+0000653c: ldr        x8, [x20]
+00006540: mov        w21, #0xec71
+00006544: movk       w21, #0x7e92, lsl #16
+00006548: b          #0x8534
+0000654c: mov        w8, #0x12ef
+00006550: movk       w8, #0xed8d, lsl #16
+00006554: cmp        w21, w8
+00006558: b.le       #0x6e24
+0000655c: mov        w8, #0xb0bd
+00006560: movk       w8, #0xedd3, lsl #16
+00006564: cmp        w21, w8
+00006568: b.gt       #0x7a48
+0000656c: mov        w8, #0x12f0
+00006570: movk       w8, #0xed8d, lsl #16
+00006574: cmp        w21, w8
+00006578: b.eq       #0x89fc
+0000657c: mov        w8, #0x28dc
+00006580: movk       w8, #0xedae, lsl #16
+00006584: cmp        w21, w8
+00006588: b.ne       #0x5990
+0000658c: ldr        w8, [sp, #0x1c8]
+00006590: mov        w21, #0xdd5e
+00006594: movk       w21, #0xe07b, lsl #16
+00006598: b          #0x5990
+0000659c: mov        w8, #0x5036
+000065a0: movk       w8, #0x7da, lsl #16
+000065a4: cmp        w21, w8
+000065a8: b.le       #0x6f38
+000065ac: mov        w8, #0xcd0e
+000065b0: movk       w8, #0x8f0, lsl #16
+000065b4: cmp        w21, w8
+000065b8: b.gt       #0x7a8c
+000065bc: mov        w8, #0x5037
+000065c0: movk       w8, #0x7da, lsl #16
+000065c4: cmp        w21, w8
+000065c8: b.eq       #0x8a24
+000065cc: mov        w8, #0xffbf
+000065d0: movk       w8, #0x861, lsl #16
+000065d4: cmp        w21, w8
+000065d8: b.ne       #0x5990
+000065dc: adrp       x8, #0xb000
+000065e0: ldr        x8, [x8, #0xfb8]
+000065e4: adrp       x9, #0xb000
+000065e8: ldr        w8, [x8]
+000065ec: ldr        x9, [x9, #0xfe8]
+000065f0: neg        w10, w8
+000065f4: ldr        w9, [x9]
+000065f8: mvn        w10, w10
+000065fc: mul        w8, w10, w8
+00006600: eor        w10, w8, #0xfffffffe
+00006604: tst        w10, w8
+00006608: cset       w8, eq
+0000660c: cmp        w9, #0xa
+00006610: cset       w9, lt
+00006614: and        w10, w9, w8
+00006618: eor        w8, w9, w8
+0000661c: orr        w8, w10, w8
+00006620: cmp        w8, #0
+00006624: mov        w8, #0x3412
+00006628: mov        w9, #0x66d9
+0000662c: movk       w8, #0xa4a7, lsl #16
+00006630: movk       w9, #0xa2bd, lsl #16
+00006634: csel       w21, w9, w8, ne
+00006638: b          #0x5990
+0000663c: mov        w8, #0x43c1
+00006640: movk       w8, #0x4e4e, lsl #16
+00006644: cmp        w21, w8
+00006648: b.le       #0x6f78
+0000664c: mov        w8, #0x754a
+00006650: movk       w8, #0x5016, lsl #16
+00006654: cmp        w21, w8
+00006658: b.gt       #0x7b00
+0000665c: mov        w8, #0x43c2
+00006660: movk       w8, #0x4e4e, lsl #16
+00006664: cmp        w21, w8
+00006668: b.eq       #0x8a40
+0000666c: mov        w8, #0x49b4
+00006670: movk       w8, #0x4e7b, lsl #16
+00006674: cmp        w21, w8
+00006678: b.ne       #0x5990
+0000667c: mov        w21, #0xda4a
+00006680: movk       w21, #0x25b5, lsl #16
+00006684: b          #0x5990
+00006688: mov        w8, #0x57e2
+0000668c: movk       w8, #0x2767, lsl #16
+00006690: cmp        w21, w8
+00006694: b.le       #0x7018
+00006698: mov        w8, #0x3657
+0000669c: movk       w8, #0x2aee, lsl #16
+000066a0: cmp        w21, w8
+000066a4: b.gt       #0x7b2c
+000066a8: mov        w8, #0x57e3
+000066ac: movk       w8, #0x2767, lsl #16
+000066b0: cmp        w21, w8
+000066b4: b.eq       #0x8a60
+000066b8: mov        w8, #0x2496
+000066bc: movk       w8, #0x28aa, lsl #16
+000066c0: cmp        w21, w8
+000066c4: b.ne       #0x5990
+000066c8: ldur       x8, [x29, #-0xb0]
+000066cc: mov        w21, #0xe0e6
+000066d0: movk       w21, #0xc535, lsl #16
+000066d4: str        x8, [sp, #0x10]
+000066d8: b          #0x5990
+000066dc: mov        w8, #0xf542
+000066e0: movk       w8, #0x73d6, lsl #16
+000066e4: cmp        w21, w8
+000066e8: b.le       #0x70e8
+000066ec: mov        w8, #0x2d58
+000066f0: movk       w8, #0x786c, lsl #16
+000066f4: cmp        w21, w8
+000066f8: b.gt       #0x7b60
+000066fc: mov        w8, #0xf543
+00006700: movk       w8, #0x73d6, lsl #16
+00006704: cmp        w21, w8
+00006708: b.eq       #0x8a74
+0000670c: mov        w8, #0xef8f
+00006710: movk       w8, #0x7821, lsl #16
+00006714: cmp        w21, w8
+00006718: b.ne       #0x5990
+0000671c: ldr        x8, [x20]
+00006720: mov        w21, #0xa3fc
+00006724: movk       w21, #0x7001, lsl #16
+00006728: b          #0x9c64
+0000672c: mov        w8, #0x6385
+00006730: movk       w8, #0x9544, lsl #16
+00006734: cmp        w21, w8
+00006738: b.le       #0x7278
+0000673c: mov        w8, #0xc58e
+00006740: movk       w8, #0x9796, lsl #16
+00006744: cmp        w21, w8
+00006748: b.gt       #0x7c18
+0000674c: mov        w8, #0x6386
+00006750: movk       w8, #0x9544, lsl #16
+00006754: cmp        w21, w8
+00006758: b.eq       #0x924c
+0000675c: mov        w8, #0x8781
+00006760: movk       w8, #0x962c, lsl #16
+00006764: cmp        w21, w8
+00006768: b.ne       #0x5990
+0000676c: ldrb       w8, [sp, #0x147]
+00006770: mov        w9, #0xe4bd
+00006774: movk       w9, #0x3f4a, lsl #16
+00006778: cmp        w8, #0
+0000677c: mov        w8, #0xd904
+00006780: movk       w8, #0xcdc7, lsl #16
+00006784: csel       w21, w9, w8, ne
+00006788: b          #0x5990
+0000678c: mov        w8, #0x4cf4
+00006790: movk       w8, #0xacc3, lsl #16
+00006794: cmp        w21, w8
+00006798: b.le       #0x72f0
+0000679c: mov        w8, #0x535f
+000067a0: movk       w8, #0xae52, lsl #16
+000067a4: cmp        w21, w8
+000067a8: b.gt       #0x7c80
+000067ac: mov        w8, #0x4cf5
+000067b0: movk       w8, #0xacc3, lsl #16
+000067b4: cmp        w21, w8
+000067b8: b.eq       #0x92b8
+000067bc: mov        w8, #0x81d8
+000067c0: movk       w8, #0xad63, lsl #16
+000067c4: cmp        w21, w8
+000067c8: b.ne       #0x5990
+000067cc: ldrb       w8, [sp, #0x1bf]
+000067d0: mov        w9, #0xfd09
+000067d4: movk       w9, #0xe99f, lsl #16
+000067d8: cmp        w8, #0
+000067dc: mov        w8, #0x3b89
+000067e0: movk       w8, #0x7ae0, lsl #16
+000067e4: csel       w21, w9, w8, ne
+000067e8: b          #0x5990
+000067ec: mov        w8, #0x105a
+000067f0: movk       w8, #0x336, lsl #16
+000067f4: cmp        w21, w8
+000067f8: b.le       #0x75d0
+000067fc: mov        w8, #0x4af0
+00006800: movk       w8, #0x4e3, lsl #16
+00006804: cmp        w21, w8
+00006808: b.gt       #0x7ea4
+0000680c: mov        w8, #0x105b
+00006810: movk       w8, #0x336, lsl #16
+00006814: cmp        w21, w8
+00006818: b.eq       #0x92c4
+0000681c: mov        w8, #0x9c9a
+00006820: movk       w8, #0x43f, lsl #16
+00006824: cmp        w21, w8
+00006828: b.ne       #0x5990
+0000682c: ldr        x8, [x20]
+00006830: mov        w21, #0x3f5d
+00006834: movk       w21, #0x484c, lsl #16
+00006838: b          #0x7bf4
+0000683c: mov        w8, #0x8c5e
+00006840: movk       w8, #0x44cc, lsl #16
+00006844: cmp        w21, w8
+00006848: b.le       #0x767c
+0000684c: mov        w8, #0x2fca
+00006850: movk       w8, #0x46aa, lsl #16
+00006854: cmp        w21, w8
+00006858: b.gt       #0x7f38
+0000685c: mov        w8, #0x8c5f
+00006860: movk       w8, #0x44cc, lsl #16
+00006864: cmp        w21, w8
+00006868: b.eq       #0x92d4
+0000686c: mov        w8, #0xebc2
+00006870: movk       w8, #0x4599, lsl #16
+00006874: cmp        w21, w8
+00006878: b.ne       #0x5990
+0000687c: mov        w21, #0x9ff4
+00006880: movk       w21, #0x573b, lsl #16
+00006884: b          #0x5990
+00006888: mov        w8, #0xbc8e
+0000688c: movk       w8, #0x2041, lsl #16
+00006890: cmp        w21, w8
+00006894: b.le       #0x76d8
+00006898: mov        w8, #0xa789
+0000689c: movk       w8, #0x23c6, lsl #16
+000068a0: cmp        w21, w8
+000068a4: b.gt       #0x7ff8
+000068a8: mov        w8, #0xbc8f
+000068ac: movk       w8, #0x2041, lsl #16
+000068b0: cmp        w21, w8
+000068b4: b.eq       #0x930c
+000068b8: mov        w8, #0xdff8
+000068bc: movk       w8, #0x2282, lsl #16
+000068c0: cmp        w21, w8
+000068c4: b.ne       #0x5990
+000068c8: ldr        x8, [sp, #0x1f8]
+000068cc: mov        w21, #0xa262
+000068d0: movk       w21, #0xd2b4, lsl #16
+000068d4: str        x8, [sp, #0x18]
+000068d8: b          #0x5990
+000068dc: mov        w8, #0xd80b
+000068e0: movk       w8, #0x6993, lsl #16
+000068e4: cmp        w21, w8
+000068e8: b.le       #0x7714
+000068ec: mov        w8, #0xf44
+000068f0: movk       w8, #0x6aba, lsl #16
+000068f4: cmp        w21, w8
+000068f8: b.gt       #0x8024
+000068fc: mov        w8, #0xd80c
+00006900: movk       w8, #0x6993, lsl #16
+00006904: cmp        w21, w8
+00006908: b.eq       #0x931c
+0000690c: mov        w8, #0x903c
+00006910: movk       w8, #0x69b7, lsl #16
+00006914: cmp        w21, w8
+00006918: b.ne       #0x5990
+0000691c: mov        w21, #0xf21f
+00006920: movk       w21, #0xf2ff, lsl #16
+00006924: b          #0x5990
+00006928: mov        w8, #0xa261
+0000692c: movk       w8, #0xd2b4, lsl #16
+00006930: cmp        w21, w8
+00006934: b.le       #0x77b0
+00006938: mov        w8, #0x5ed1
+0000693c: movk       w8, #0xd445, lsl #16
+00006940: cmp        w21, w8
+00006944: b.gt       #0x80b4
+00006948: mov        w8, #0xa262
+0000694c: movk       w8, #0xd2b4, lsl #16
+00006950: cmp        w21, w8
+00006954: b.eq       #0x933c
+00006958: mov        w8, #0x4d6e
+0000695c: movk       w8, #0xd2ec, lsl #16
+00006960: cmp        w21, w8
+00006964: b.ne       #0x5990
+00006968: ldur       w8, [x29, #-0xbc]
+0000696c: mov        w21, #0x5ed2
+00006970: movk       w21, #0xd445, lsl #16
+00006974: b          #0x5990
+00006978: mov        w8, #0x6fb5
+0000697c: movk       w8, #0xc8eb, lsl #16
+00006980: cmp        w21, w8
+00006984: b.le       #0x7894
+00006988: mov        w8, #0xd088
+0000698c: movk       w8, #0xcd0f, lsl #16
+00006990: cmp        w21, w8
+00006994: b.gt       #0x8124
+00006998: mov        w8, #0x6fb6
+0000699c: movk       w8, #0xc8eb, lsl #16
+000069a0: cmp        w21, w8
+000069a4: b.eq       #0x9c14
+000069a8: mov        w8, #0x579b
+000069ac: movk       w8, #0xcc6e, lsl #16
+000069b0: cmp        w21, w8
+000069b4: b.ne       #0x5990
+000069b8: adrp       x8, #0xb000
+000069bc: ldr        x8, [x8, #0xfb8]
+000069c0: adrp       x9, #0xb000
+000069c4: ldr        w8, [x8]
+000069c8: ldr        x9, [x9, #0xfe8]
+000069cc: neg        w10, w8
+000069d0: mvn        w10, w10
+000069d4: ldr        w9, [x9]
+000069d8: mul        w8, w10, w8
+000069dc: mvn        w8, w8
+000069e0: orr        w8, w8, #0xfffffffe
+000069e4: cmn        w8, #1
+000069e8: cset       w8, ne
+000069ec: cmp        w9, #9
+000069f0: cset       w9, gt
+000069f4: eor        w10, w9, w8
+000069f8: orr        w8, w9, w8
+000069fc: eor        w8, w8, #1
+00006a00: orr        w8, w10, w8
+00006a04: cmp        w8, #0
+00006a08: mov        w8, #0x42
+00006a0c: mov        w9, #0x62e8
+00006a10: movk       w8, #0xa9f4, lsl #16
+00006a14: movk       w9, #0x5a3a, lsl #16
+00006a18: csel       w21, w9, w8, ne
+00006a1c: b          #0x5990
+00006a20: mov        w8, #0x4ff3
+00006a24: movk       w8, #0xf431, lsl #16
+00006a28: cmp        w21, w8
+00006a2c: b.le       #0x78e4
+00006a30: mov        w8, #0x4ff4
+00006a34: movk       w8, #0xf431, lsl #16
+00006a38: cmp        w21, w8
+00006a3c: b.eq       #0x8700
+00006a40: mov        w8, #0x7d84
+00006a44: movk       w8, #0xf69d, lsl #16
+00006a48: cmp        w21, w8
+00006a4c: b.eq       #0x86f0
+00006a50: mov        w8, #0x5b7d
+00006a54: movk       w8, #0xfbb6, lsl #16
+00006a58: cmp        w21, w8
+00006a5c: b.ne       #0x5990
+00006a60: ldrb       w8, [sp, #0x207]
+00006a64: mov        w9, #0xda4a
+00006a68: movk       w9, #0x25b5, lsl #16
+00006a6c: cmp        w8, #0
+00006a70: mov        w8, #0xc863
+00006a74: movk       w8, #0xb46e, lsl #16
+00006a78: csel       w21, w8, w9, ne
+00006a7c: b          #0x5990
+00006a80: mov        w8, #0x66d8
+00006a84: movk       w8, #0xa2bd, lsl #16
+00006a88: cmp        w21, w8
+00006a8c: b.gt       #0x8238
+00006a90: mov        w8, #0xbf1a
+00006a94: movk       w8, #0xa169, lsl #16
+00006a98: cmp        w21, w8
+00006a9c: b.eq       #0xa330
+00006aa0: mov        w8, #0xa24c
+00006aa4: movk       w8, #0xa26c, lsl #16
+00006aa8: cmp        w21, w8
+00006aac: b.ne       #0x5990
+00006ab0: adrp       x8, #0xb000
+00006ab4: ldr        x8, [x8, #0xfb8]
+00006ab8: ldr        x9, [sp, #0x20]
+00006abc: ldr        w8, [x8]
+00006ac0: stur       x9, [x29, #-0xa0]
+00006ac4: adrp       x9, #0xb000
+00006ac8: ldr        x9, [x9, #0xfe8]
+00006acc: sub        w10, w8, #1
+00006ad0: mul        w8, w10, w8
+00006ad4: eor        w10, w8, #0xfffffffe
+00006ad8: ldr        w9, [x9]
+00006adc: tst        w10, w8
+00006ae0: cset       w8, eq
+00006ae4: cmp        w9, #0xa
+00006ae8: cset       w9, lt
+00006aec: and        w10, w9, w8
+00006af0: eor        w8, w9, w8
+00006af4: orr        w8, w10, w8
+00006af8: cmp        w8, #0
+00006afc: mov        w8, #0x8e3
+00006b00: mov        w9, #0x2bfc
+00006b04: movk       w8, #0x2522, lsl #16
+00006b08: movk       w9, #0xddfd, lsl #16
+00006b0c: csel       w21, w9, w8, ne
+00006b10: b          #0x5990
+00006b14: mov        w8, #0xb97b
+00006b18: movk       w8, #0xbbcf, lsl #16
+00006b1c: cmp        w21, w8
+00006b20: b.gt       #0x826c
+00006b24: mov        w8, #0xfc80
+00006b28: movk       w8, #0xba33, lsl #16
+00006b2c: cmp        w21, w8
+00006b30: b.eq       #0xa33c
+00006b34: mov        w8, #0xf258
+00006b38: movk       w8, #0xbb85, lsl #16
+00006b3c: cmp        w21, w8
+00006b40: b.ne       #0x5990
+00006b44: ldr        x8, [x20]
+00006b48: mov        w21, #0x3ef
+00006b4c: mov        x0, x20
+00006b50: movk       w21, #0x3f53, lsl #16
+00006b54: ldr        x8, [x8, #0x88]
+00006b58: blr        x8
+00006b5c: b          #0x5990
+00006b60: mov        w8, #0x7379
+00006b64: movk       w8, #0x1289, lsl #16
+00006b68: cmp        w21, w8
+00006b6c: b.gt       #0x8440
+00006b70: mov        w8, #0x481
+00006b74: movk       w8, #0xdc6, lsl #16
+00006b78: cmp        w21, w8
+00006b7c: b.eq       #0xa618
+00006b80: mov        w8, #0x71a8
+00006b84: movk       w8, #0x109b, lsl #16
+00006b88: cmp        w21, w8
+00006b8c: b.ne       #0x5990
+00006b90: adrp       x8, #0xb000
+00006b94: ldr        x8, [x8, #0xfb8]
+00006b98: adrp       x9, #0xb000
+00006b9c: ldr        w8, [x8]
+00006ba0: ldr        x9, [x9, #0xfe8]
+00006ba4: sub        w10, w8, #1
+00006ba8: ldr        w9, [x9]
+00006bac: mul        w8, w10, w8
+00006bb0: eor        w10, w8, #0xfffffffe
+00006bb4: tst        w10, w8
+00006bb8: cset       w8, eq
+00006bbc: cmp        w9, #0xa
+00006bc0: cset       w9, lt
+00006bc4: and        w10, w9, w8
+00006bc8: eor        w8, w9, w8
+00006bcc: orr        w8, w10, w8
+00006bd0: cmp        w8, #0
+00006bd4: mov        w8, #0xdd42
+00006bd8: mov        w9, #0x84fe
+00006bdc: movk       w8, #0x3418, lsl #16
+00006be0: movk       w9, #0x163d, lsl #16
+00006be4: csel       w21, w9, w8, ne
+00006be8: b          #0x5990
+00006bec: mov        w8, #0xbea7
+00006bf0: movk       w8, #0x58e8, lsl #16
+00006bf4: cmp        w21, w8
+00006bf8: b.gt       #0x84c0
+00006bfc: mov        w8, #0x1d53
+00006c00: movk       w8, #0x5793, lsl #16
+00006c04: cmp        w21, w8
+00006c08: b.eq       #0xa644
+00006c0c: mov        w8, #0x8dfc
+00006c10: movk       w8, #0x57c7, lsl #16
+00006c14: cmp        w21, w8
+00006c18: b.ne       #0x5990
+00006c1c: mov        w21, #0x9ff4
+00006c20: movk       w21, #0x573b, lsl #16
+00006c24: b          #0x5990
+00006c28: mov        w8, #0xbd20
+00006c2c: movk       w8, #0x36bd, lsl #16
+00006c30: cmp        w21, w8
+00006c34: b.gt       #0x84f8
+00006c38: mov        w8, #0x4401
+00006c3c: movk       w8, #0x3384, lsl #16
+00006c40: cmp        w21, w8
+00006c44: b.eq       #0xa650
+00006c48: mov        w8, #0xdd42
+00006c4c: movk       w8, #0x3418, lsl #16
+00006c50: cmp        w21, w8
+00006c54: b.ne       #0x5990
+00006c58: ldr        x8, [x20]
+00006c5c: mov        w21, #0x84fe
+00006c60: movk       w21, #0x163d, lsl #16
+00006c64: b          #0xa9c0
+00006c68: mov        w8, #0xb953
+00006c6c: movk       w8, #0x7f1f, lsl #16
+00006c70: cmp        w21, w8
+00006c74: b.gt       #0x8598
+00006c78: mov        w8, #0xb247
+00006c7c: movk       w8, #0x7dec, lsl #16
+00006c80: cmp        w21, w8
+00006c84: b.eq       #0xa6f4
+00006c88: mov        w8, #0xec71
+00006c8c: movk       w8, #0x7e92, lsl #16
+00006c90: cmp        w21, w8
