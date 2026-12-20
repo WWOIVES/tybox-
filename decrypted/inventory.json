@@ -1,0 +1,34 @@
+{
+  "package": "wex_spider_plaintext.zip",
+  "md5": "54421cc2828cc11b5530f378cebd8c9a",
+  "size": 1017279,
+  "guard_md5": "e7ace027913b25fa1bd609d28ff28f81",
+  "guard_size": 1017279,
+  "files": [
+    {
+      "name": "classes.dex",
+      "size": 2214484,
+      "md5": "51c868984a218dd33864e1041d814083",
+      "crc": "0x5536bdb5",
+      "class_count": 1165
+    },
+    {
+      "name": "META-INF/MANIFEST.MF",
+      "size": 69,
+      "md5": "7708c4eafaba5043f1adfcca500868bc",
+      "crc": "0x3d3ab5c8"
+    },
+    {
+      "name": "assets/libwex_v7.so",
+      "size": 97052,
+      "md5": "4180716869d447f4000904528e0a4e76",
+      "crc": "0x7fbcadf"
+    },
+    {
+      "name": "assets/libwex_v8.so",
+      "size": 113816,
+      "md5": "f93a4aa96de36b2a1e942aa3c08e6e04",
+      "crc": "0x44f415d5"
+    }
+  ]
+}
