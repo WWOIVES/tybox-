@@ -1,0 +1,328 @@
+
+============== Lcom/github/catvod/spider/DexNative; ==============
+
+---- <clinit> ()V ----
+  0x0000 const-string           v0, ".wexfnw"
+  0x0000 new-instance           v1, Ljava/lang/StringBuilder;
+  0x0000 invoke-direct          v1, Ljava/lang/StringBuilder;-><init>()V
+  0x0000 invoke-static          Lcom/github/catvod/spider/Init;->context()Landroid/app/Application;
+  0x0000 move-result-object     v2
+  0x0000 invoke-virtual         v2, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+  0x0000 move-result-object     v2
+  0x0000 invoke-virtual         v2, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+  0x0000 move-result-object     v2
+  0x0000 invoke-virtual         v1, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  0x0000 sget-object            v2, Ljava/io/File;->separator Ljava/lang/String;
+  0x0000 invoke-virtual         v1, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  0x0000 invoke-virtual         v1, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  0x0000 move-result-object     v1
+  0x0000 invoke-static          v1, v0, Lcom/github/catvod/spider/Init;->deleteFilesWithFeature(Ljava/lang/String; Ljava/lang/String;)I
+  0x0000 sget-object            v1, Landroid/os/Build;->CPU_ABI Ljava/lang/String;
+  0x0000 const-string           v2, "64"
+  0x0000 invoke-virtual         v1, v2, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+  0x0000 move-result            v1
+  0x0000 if-eqz                 v1, +005h
+  0x0000 const-string           v1, "v8"
+  0x0000 goto                   +3h
+  0x0000 const-string           v1, "v7"
+  0x0000 new-instance           v2, Ljava/lang/StringBuilder;
+  0x0000 invoke-direct          v2, Ljava/lang/StringBuilder;-><init>()V
+  0x0000 const-string           v3, "wexguard_"
+  0x0000 invoke-virtual         v2, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  0x0000 invoke-virtual         v2, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  0x0000 const-string           v1, ".so"
+  0x0000 invoke-virtual         v2, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  0x0000 invoke-virtual         v2, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  0x0000 move-result-object     v1
+  0x0000 new-instance           v2, Ljava/io/File;
+  0x0000 invoke-static          Lcom/github/catvod/spider/Init;->context()Landroid/app/Application;
+  0x0000 move-result-object     v3
+  0x0000 invoke-virtual         v3, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+  0x0000 move-result-object     v3
+  0x0000 new-instance           v4, Ljava/lang/StringBuilder;
+  0x0000 invoke-direct          v4, Ljava/lang/StringBuilder;-><init>()V
+  0x0000 invoke-virtual         v4, v0, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  0x0000 const/16               v0, 10
+  0x0000 invoke-static          v0, Lcom/github/catvod/spider/Init;->generateRandomString(I)Ljava/lang/String;
+  0x0000 move-result-object     v0
+  0x0000 invoke-virtual         v4, v0, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  0x0000 invoke-virtual         v4, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  0x0000 move-result-object     v0
+  0x0000 invoke-direct          v2, v3, v0, Ljava/io/File;-><init>(Ljava/io/File; Ljava/lang/String;)V
+  0x0000 invoke-static          Lcom/github/catvod/spider/Init;->classLoader()Ljava/lang/ClassLoader;
+  0x0000 move-result-object     v0
+  0x0000 new-instance           v3, Ljava/lang/StringBuilder;
+  0x0000 invoke-direct          v3, Ljava/lang/StringBuilder;-><init>()V
+  0x0000 const-string           v4, "assets/"
+  0x0000 invoke-virtual         v3, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  0x0000 invoke-virtual         v3, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  0x0000 invoke-virtual         v3, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  0x0000 move-result-object     v1
+  0x0000 invoke-virtual         v0, v1, Ljava/lang/ClassLoader;->getResourceAsStream(Ljava/lang/String;)Ljava/io/InputStream;
+  0x0000 move-result-object     v0
+  0x0000 new-instance           v1, Ljava/io/FileOutputStream;
+  0x0000 invoke-direct          v1, v2, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
+  0x0000 const/16               v3, 8192
+  0x0000 new-array              v3, v3, [B
+  0x0000 invoke-virtual         v0, v3, Ljava/io/InputStream;->read([B)I
+  0x0000 move-result            v4
+  0x0000 const/4                v5, -1
+  0x0000 if-eq                  v4, v5, +007h
+  0x0000 const/4                v5, 0
+  0x0000 invoke-virtual         v1, v3, v5, v4, Ljava/io/OutputStream;->write([B I I)V
+  0x0000 goto                   -bh
+  0x0000 invoke-virtual         v0, Ljava/io/InputStream;->close()V
+  0x0000 invoke-virtual         v1, Ljava/io/OutputStream;->close()V
+  0x0000 invoke-static          v2, Lcom/github/catvod/spider/NativeFile;->prepareForLoad(Ljava/io/File;)V
+  0x0000 invoke-virtual         v2, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+  0x0000 move-result-object     v0
+  0x0000 invoke-static          v0, Ljava/lang/System;->load(Ljava/lang/String;)V
+  0x0000 return-void            
+  0x0000 move-exception         v0
+  0x0000 goto                   +2h
+  0x0000 move-exception         v0
+  0x0000 new-instance           v1, Ljava/lang/RuntimeException;
+  0x0000 invoke-direct          v1, v0, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+  0x0000 throw                  v1
+
+---- <init> ()V ----
+  0x0000 invoke-direct          v0, Ljava/lang/Object;-><init>()V
+  0x0000 return-void            
+
+---- getLoader (Ljava/lang/Object;)Ljava/lang/Object; ----
+  [NATIVE/ABSTRACT]
+
+---- getSpider (Ljava/lang/Object; Ljava/lang/String;)Ljava/lang/Object; ----
+  [NATIVE/ABSTRACT]
+
+---- proxyInvoke (Ljava/lang/Object; Ljava/lang/Object;)[Ljava/lang/Object; ----
+  [NATIVE/ABSTRACT]
+
+============== Lcom/github/catvod/spider/Init$1; ==============
+
+---- <init> (Ljava/lang/String;)V ----
+  0x0000 iput-object            v1, v0, Lcom/github/catvod/spider/Init$1;->oOoOoOoOoOoOoO0o Ljava/lang/String;
+  0x0000 invoke-direct          v0, Ljava/lang/Object;-><init>()V
+  0x0000 return-void            
+
+---- accept (Ljava/io/File; Ljava/lang/String;)Z ----
+  0x0000 iget-object            v1, v0, Lcom/github/catvod/spider/Init$1;->oOoOoOoOoOoOoO0o Ljava/lang/String;
+  0x0000 invoke-virtual         v2, v1, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+  0x0000 move-result            v1
+  0x0000 return                 v1
+
+============== Lcom/github/catvod/spider/Init$Loader; ==============
+
+---- <clinit> ()V ----
+  0x0000 new-instance           v0, Lcom/github/catvod/spider/Init;
+  0x0000 invoke-direct          v0, Lcom/github/catvod/spider/Init;-><init>()V
+  0x0000 sput-object            v0, Lcom/github/catvod/spider/Init$Loader;->oOoOoOoOoOoOoO0o Lcom/github/catvod/spider/Init;
+  0x0000 return-void            
+
+---- <init> ()V ----
+  0x0000 invoke-direct          v0, Ljava/lang/Object;-><init>()V
+  0x0000 return-void            
+
+============== Lcom/github/catvod/spider/Init; ==============
+
+---- <init> ()V ----
+  0x0000 invoke-direct          v1, Ljava/lang/Object;-><init>()V
+  0x0000 invoke-virtual         v1, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  0x0000 move-result-object     v0
+  0x0000 invoke-virtual         v0, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+  0x0000 move-result-object     v0
+  0x0000 iput-object            v0, v1, Lcom/github/catvod/spider/Init;->oOo0oOo0Oo0oO0Oo Ljava/lang/ClassLoader;
+  0x0000 return-void            
+
+---- classLoader ()Ljava/lang/ClassLoader; ----
+  0x0000 invoke-static          Lcom/github/catvod/spider/Init;->get()Lcom/github/catvod/spider/Init;
+  0x0000 move-result-object     v0
+  0x0000 iget-object            v0, v0, Lcom/github/catvod/spider/Init;->oOo0oOo0Oo0oO0Oo Ljava/lang/ClassLoader;
+  0x0000 return-object          v0
+
+---- context ()Landroid/app/Application; ----
+  0x0000 invoke-static          Lcom/github/catvod/spider/Init;->get()Lcom/github/catvod/spider/Init;
+  0x0000 move-result-object     v0
+  0x0000 iget-object            v0, v0, Lcom/github/catvod/spider/Init;->oOoOoOoOoOoOoO0o Landroid/app/Application;
+  0x0000 return-object          v0
+
+---- deleteFilesWithFeature (Ljava/lang/String; Ljava/lang/String;)I ----
+  0x0000 new-instance           v0, Ljava/io/File;
+  0x0000 invoke-direct          v0, v4, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  0x0000 invoke-virtual         v0, Ljava/io/File;->isDirectory()Z
+  0x0000 move-result            v4
+  0x0000 const/4                v1, 0
+  0x0000 if-nez                 v4, +003h
+  0x0000 return                 v1
+  0x0000 new-instance           v4, Lcom/github/catvod/spider/Init$1;
+  0x0000 invoke-direct          v4, v5, Lcom/github/catvod/spider/Init$1;-><init>(Ljava/lang/String;)V
+  0x0000 invoke-virtual         v0, v4, Ljava/io/File;->listFiles(Ljava/io/FilenameFilter;)[Ljava/io/File;
+  0x0000 move-result-object     v4
+  0x0000 if-eqz                 v4, +01ah
+  0x0000 array-length           v5, v4
+  0x0000 const/4                v0, 0
+  0x0000 if-ge                  v1, v5, +015h
+  0x0000 aget-object            v2, v4, v1
+  0x0000 invoke-virtual         v2, Ljava/io/File;->isFile()Z
+  0x0000 move-result            v3
+  0x0000 if-eqz                 v3, +00ah
+  0x0000 invoke-virtual         v2, Ljava/io/File;->delete()Z
+  0x0000 move-result            v2
+  0x0000 if-eqz                 v2, +004h
+  0x0000 add-int/lit8           v0, v0, 1
+  0x0000 add-int/lit8           v1, v1, 1
+  0x0000 goto                   -14h
+  0x0000 move                   v1, v0
+  0x0000 return                 v1
+
+---- generateRandomString (I)Ljava/lang/String; ----
+  0x0000 new-instance           v0, Ljava/lang/StringBuilder;
+  0x0000 invoke-direct          v0, Ljava/lang/StringBuilder;-><init>()V
+  0x0000 const/16               v1, 36
+  0x0000 new-array              v2, v1, [C
+  0x0000 fill-array-data        v2, +000001dh
+  0x0000 new-instance           v3, Ljava/util/Random;
+  0x0000 invoke-direct          v3, Ljava/util/Random;-><init>()V
+  0x0000 const/4                v4, 0
+  0x0000 if-ge                  v4, v6, +00eh
+  0x0000 invoke-virtual         v3, v1, Ljava/util/Random;->nextInt(I)I
+  0x0000 move-result            v5
+  0x0000 aget-char              v5, v2, v5
+  0x0000 invoke-virtual         v0, v5, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+  0x0000 add-int/lit8           v4, v4, 1
+  0x0000 goto                   -dh
+  0x0000 invoke-virtual         v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  0x0000 move-result-object     v6
+  0x0000 return-object          v6
+  0x0000 nop                    
+  0x0000 fill-array-data-payload b'a\x00b\x00c\x00d\x00e\x00f\x00g\x00h\x00i\x00j\x00k\x00l\x00m\x00n\x00o\x00p\x00q\x00r\x00s\x00t\x00u\x00v\x00w\x00x\x00y\x00z\x000\x001\x002\x003\x004\x005\x006\x007\x008\x009\x00' | \x61\x00\x62\x00\x63\x00\x64\x00\x65\x00\x66\x00\x67\x00\x68\x00\x69\x00\x6a\x00\x6b\x00\x6c\x00\x6d\x00\x6e\x00\x6f\x00\x70\x00\x71\x00\x72\x00\x73\x00\x74\x00\x75\x00\x76\x00\x77\x00\x78\x00\x79\x00\x7a\x00\x30\x00\x31\x00\x32\x00\x33\x00\x34\x00\x35\x00\x36\x00\x37\x00\x38\x00\x39\x00
+
+---- get ()Lcom/github/catvod/spider/Init; ----
+  0x0000 sget-object            v0, Lcom/github/catvod/spider/Init$Loader;->oOoOoOoOoOoOoO0o Lcom/github/catvod/spider/Init;
+  0x0000 return-object          v0
+
+---- getSpider (Ljava/lang/String;)Lcom/github/catvod/crawler/Spider; ----
+  0x0000 const-class            v0, Lcom/github/catvod/spider/Init;
+  0x0000 monitor-enter          v0
+  0x0000 invoke-static          Lcom/github/catvod/spider/Init;->loader()Ldalvik/system/DexClassLoader;
+  0x0000 move-result-object     v1
+  0x0000 invoke-static          v1, v2, Lcom/github/catvod/spider/DexNative;->getSpider(Ljava/lang/Object; Ljava/lang/String;)Ljava/lang/Object;
+  0x0000 move-result-object     v2
+  0x0000 check-cast             v2, Lcom/github/catvod/crawler/Spider;
+  0x0000 monitor-exit           v0
+  0x0000 return-object          v2
+  0x0000 move-exception         v2
+  0x0000 monitor-exit           v0
+  0x0000 throw                  v2
+
+---- init (Landroid/content/Context;)V ----
+  0x0000 invoke-static          Lcom/github/catvod/spider/Init;->get()Lcom/github/catvod/spider/Init;
+  0x0000 move-result-object     v0
+  0x0000 move-object            v1, v2
+  0x0000 check-cast             v1, Landroid/app/Application;
+  0x0000 iput-object            v1, v0, Lcom/github/catvod/spider/Init;->oOoOoOoOoOoOoO0o Landroid/app/Application;
+  0x0000 invoke-static          Lcom/github/catvod/spider/Init;->get()Lcom/github/catvod/spider/Init;
+  0x0000 move-result-object     v0
+  0x0000 invoke-static          v2, Lcom/github/catvod/spider/DexNative;->getLoader(Ljava/lang/Object;)Ljava/lang/Object;
+  0x0000 move-result-object     v2
+  0x0000 check-cast             v2, Ldalvik/system/DexClassLoader;
+  0x0000 iput-object            v2, v0, Lcom/github/catvod/spider/Init;->oOoOoOo0oOo0o0oO Ldalvik/system/DexClassLoader;
+  0x0000 return-void            
+
+---- loader ()Ldalvik/system/DexClassLoader; ----
+  0x0000 invoke-static          Lcom/github/catvod/spider/Init;->get()Lcom/github/catvod/spider/Init;
+  0x0000 move-result-object     v0
+  0x0000 iget-object            v0, v0, Lcom/github/catvod/spider/Init;->oOoOoOo0oOo0o0oO Ldalvik/system/DexClassLoader;
+  0x0000 return-object          v0
+
+---- proxyInvoke (Ljava/util/Map;)[Ljava/lang/Object; ----
+  0x0000 invoke-static          Lcom/github/catvod/spider/Init;->loader()Ldalvik/system/DexClassLoader;
+  0x0000 move-result-object     v0
+  0x0000 invoke-static          v0, v1, Lcom/github/catvod/spider/DexNative;->proxyInvoke(Ljava/lang/Object; Ljava/lang/Object;)[Ljava/lang/Object;
+  0x0000 move-result-object     v1
+  0x0000 return-object          v1
+
+============== Lcom/github/catvod/spider/NativeFile; ==============
+
+---- <init> ()V ----
+  0x0000 invoke-direct          v0, Ljava/lang/Object;-><init>()V
+  0x0000 return-void            
+
+---- oOoOoOoOoOoOoO0o (Ljava/io/File;)V ----
+  0x0000 const/16               v0, 320
+  0x0000 const/4                v1, 0
+  0x0000 const/4                v2, 2
+  0x0000 const/4                v3, 0
+  0x0000 const/4                v4, 1
+  0x0000 const-string           v5, "libcore.io.Libcore"
+  0x0000 invoke-static          v5, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+  0x0000 move-result-object     v5
+  0x0000 const-string           v6, "os"
+  0x0000 invoke-virtual         v5, v6, Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+  0x0000 move-result-object     v5
+  0x0000 invoke-virtual         v5, v1, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+  0x0000 move-result-object     v5
+  0x0000 invoke-virtual         v5, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  0x0000 move-result-object     v6
+  0x0000 const-string           v7, "chmod"
+  0x0000 new-array              v8, v2, [Ljava/lang/Class;
+  0x0000 const-class            v9, Ljava/lang/String;
+  0x0000 aput-object            v9, v8, v3
+  0x0000 sget-object            v9, Ljava/lang/Integer;->TYPE Ljava/lang/Class;
+  0x0000 aput-object            v9, v8, v4
+  0x0000 invoke-virtual         v6, v7, v8, Ljava/lang/Class;->getMethod(Ljava/lang/String; [Ljava/lang/Class;)Ljava/lang/reflect/Method;
+  0x0000 move-result-object     v6
+  0x0000 new-array              v7, v2, [Ljava/lang/Object;
+  0x0000 invoke-virtual         v10, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+  0x0000 move-result-object     v8
+  0x0000 aput-object            v8, v7, v3
+  0x0000 invoke-static          v0, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  0x0000 move-result-object     v8
+  0x0000 aput-object            v8, v7, v4
+  0x0000 invoke-virtual         v6, v5, v7, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object; [Ljava/lang/Object;)Ljava/lang/Object;
+  0x0000 return-void            
+  0x0000 new-instance           v5, Ljava/lang/ProcessBuilder;
+  0x0000 const/4                v6, 3
+  0x0000 new-array              v6, v6, [Ljava/lang/String;
+  0x0000 const-string           v7, "/system/bin/chmod"
+  0x0000 aput-object            v7, v6, v3
+  0x0000 const/16               v3, 8
+  0x0000 invoke-static          v0, v3, Ljava/lang/Integer;->toString(I I)Ljava/lang/String;
+  0x0000 move-result-object     v0
+  0x0000 aput-object            v0, v6, v4
+  0x0000 invoke-virtual         v10, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+  0x0000 move-result-object     v10
+  0x0000 aput-object            v10, v6, v2
+  0x0000 invoke-direct          v5, v6, Ljava/lang/ProcessBuilder;-><init>([Ljava/lang/String;)V
+  0x0000 invoke-virtual         v5, v4, Ljava/lang/ProcessBuilder;->redirectErrorStream(Z)Ljava/lang/ProcessBuilder;
+  0x0000 move-result-object     v10
+  0x0000 invoke-virtual         v10, Ljava/lang/ProcessBuilder;->start()Ljava/lang/Process;
+  0x0000 move-result-object     v1
+  0x0000 invoke-virtual         v1, Ljava/lang/Process;->waitFor()I
+  0x0000 goto                   +4h
+  0x0000 nop                    
+  0x0000 if-eqz                 v1, +005h
+  0x0000 invoke-virtual         v1, Ljava/lang/Process;->destroy()V
+  0x0000 return-void            
+
+---- prepareForLoad (Ljava/io/File;)V ----
+  0x0000 if-nez                 v2, +003h
+  0x0000 return-void            
+  0x0000 const/4                v0, 1
+  0x0000 invoke-virtual         v2, v0, v0, Ljava/io/File;->setReadable(Z Z)Z
+  0x0000 const/4                v1, 0
+  0x0000 invoke-virtual         v2, v1, v1, Ljava/io/File;->setWritable(Z Z)Z
+  0x0000 invoke-virtual         v2, v0, v0, Ljava/io/File;->setExecutable(Z Z)Z
+  0x0000 invoke-static          v2, Lcom/github/catvod/spider/NativeFile;->oOoOoOoOoOoOoO0o(Ljava/io/File;)V
+  0x0000 return-void            
+
+============== Lcom/github/catvod/spider/Proxy; ==============
+
+---- <init> ()V ----
+  0x0000 invoke-direct          v0, Lcom/github/catvod/crawler/Spider;-><init>()V
+  0x0000 return-void            
+
+---- proxy (Ljava/util/Map;)[Ljava/lang/Object; ----
+  0x0000 invoke-static          v0, Lcom/github/catvod/spider/Init;->proxyInvoke(Ljava/util/Map;)[Ljava/lang/Object;
+  0x0000 move-result-object     v0
+  0x0000 return-object          v0
