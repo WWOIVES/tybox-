@@ -1,6 +1,6 @@
 ﻿enabled,key,name,type,api,searchable,quickSearch,filterable,changeable,indexs,timeout,类型,ext,style,notes,lock_name
 1,Douban,🐮【免费分享】🐮,3,csp_NewDouBanGuard,0,0,0,,1,,,https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt,,,0
-1,Doubanaaaa,🐮【更新日期:20261221】🐮,3,csp_NewDouBanGuard,0,0,0,,1,,,https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt,,,0
+1,Doubanaaaa,🐮【更新日期:20261224】🐮,3,csp_NewDouBanGuard,0,0,0,,1,,,https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt,,,0
 1,Wexconfig,🐮配置┃中心🐮,3,csp_PanConfigGuard,0,,,0,0,,,,"{""type"":""list""}",,0
 1,MyPan,🐮我的┃网盘🐮,3,csp_MyPanGuard,0,,,0,0,,,,"{""type"":""list""}",,0
 1,花卷,💓花卷┃4K💓‍,3,csp_AiNewHuaJuanGuard,1,1,,0,,,,,,,0
@@ -97,3 +97,4 @@
 1,SoAiQuanPanGuard,🎠全盘┃综合🎠,3,csp_SoAiQuanPanGuard,1,,,0,,,,,,,0
 1,push_agent,推送,3,csp_PushGuard,1,,,0,,,,,,,0
 1,BookYunTing,🎃‍小云┃听书🎃,3,csp_BookYunTingGuard,1,,,0,,,,,,自动新增 2026-12-21,0
+1,AnimeVivyTV,🤡微微┃动漫🤡,3,csp_AnimeVivyTVGuard,1,,,0,,,,,,自动新增 2026-12-24,0
